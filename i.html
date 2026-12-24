@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Top Online Shopping Platforms in the Philippines</title>
+    <link rel="icon" type="image/x-icon" href="images/Shopping-Bag-Logo.png">    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="s.css">
+    <link rel="stylesheet" href="s2.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-shopping-bag"></i>
+                <h3>C Studio</h3>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+                aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home"><i class="fas fa-home"></i> Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="platformsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-store"></i> Shopping Platforms
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="platformsDropdown">
+                            <li>
+                                <h6 class="dropdown-header">Top Platforms</h6>
+                            </li>
+                            <li><a class="dropdown-item" href="#shopee-card"><i class="fas fa-crown text-warning"></i>
+                                    Shopee <span class="platform-category">(Local)</span></a></li>
+                            <li><a class="dropdown-item" href="#lazada-card"><i class="fas fa-crown text-warning"></i>
+                                    Lazada <span class="platform-category">(Local)</span></a></li>
+                            <li><a class="dropdown-item" href="#amazon-card"><i class="fas fa-crown text-warning"></i>
+                                    Amazon <span class="platform-category">(International)</span></a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li>
+                                <h6 class="dropdown-header">Filter Platforms</h6>
+                            </li>
+                            <li><a class="dropdown-item filter-nav" href="#platforms-section" data-filter="all"><i
+                                        class="fas fa-th-large"></i> All Platforms</a></li>
+                            <li><a class="dropdown-item filter-nav" href="#platforms-section" data-filter="local"><i
+                                        class="fas fa-map-marker-alt"></i> Local Platforms</a></li>
+                            <li><a class="dropdown-item filter-nav" href="#platforms-section"
+                                    data-filter="international"><i class="fas fa-globe"></i> International</a></li>
+                            <li><a class="dropdown-item filter-nav" href="#platforms-section" data-filter="featured"><i
+                                        class="fas fa-star"></i> Featured</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#video-guides"><i class="fas fa-video"></i> Video Guides</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#platform-reviews"><i class="fas fa-star"></i> Reviews</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="resourcesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-life-ring"></i> Resources
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="resourcesDropdown">
+                            <li><a class="dropdown-item" href="#shopping-tips"><i class="fas fa-tags"></i> Shopping
+                                    Tips</a></li>
+                            <li><a class="dropdown-item" href="#shipping-guide"><i class="fas fa-shipping-fast"></i>
+                                    Shipping Guide</a></li>
+                            <li><a class="dropdown-item" href="#safety-tips"><i class="fas fa-shield-alt"></i> Safety
+                                    Tips</a></li>
+                            <li><a class="dropdown-item" href="#discount-codes"><i class="fas fa-percent"></i> Discount
+                                    Codes</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#sale-calendar"><i class="fas fa-calendar-alt"></i> Sale
+                                    Calendar</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about"><i class="fas fa-info-circle"></i> About</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex navbar-search" onsubmit="return false;">
+                    <div class="input-group">
+                        <input class="form-control search-input" type="search" placeholder="Search platforms..." aria-label="Search" id="searchInput">
+                        <button class="btn btn-outline-light search-btn" type="button">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </form>
+
+                <div class="d-flex">
+                    <a href="#cart" class="nav-link cart-icon" title="Shopping Cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-badge">3</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home">
+        <div class="container">
+            <h1>Most Popular Online Shopping Platforms in the Philippines</h1>
+            <p>Discover the best e-commerce platforms for your shopping needs.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <h2><br>Shop Smarter, Not Harder</h2>
+            <p>From electronics to fashion, these platforms offer a wide range of products with secure payment options
+                and fast delivery across the Philippines.</p>
+        </section>
+
+        <div id="platforms-section">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All Platforms</button>
+                <button class="filter-btn" data-filter="featured">Featured</button>
+                <button class="filter-btn" data-filter="local">Local</button>
+                <button class="filter-btn" data-filter="international">International</button>
+            </div>
+
+            <div class="platforms-container">
+                <div id="shopee-card" class="platform-card featured" data-category="featured local">
+                    <div class="rank-badge">1</div>
+                    <div class="platform-image">
+                        <img src="Images/Shopee-Logo.png" alt="Shopee Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Shopee</h3>
+                        <p>Shopee is the leading e-commerce platform in Southeast Asia and Taiwan. It offers a seamless
+                            shopping experience with free shipping, cash-on-delivery, and buyer protection.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-shipping-fast"></i> Free Shipping</span>
+                            <span><i class="fas fa-mobile-alt"></i> Mobile App</span>
+                            <span><i class="fas fa-shield-alt"></i> Buyer Protection</span>
+                        </div>
+                        <a href="https://shopee.ph" target="_blank" class="visit-btn">Visit Shopee</a>
+                    </div>
+                </div>
+
+                <div id="lazada-card" class="platform-card featured" data-category="local featured">
+                    <div class="rank-badge">2</div>
+                    <div class="platform-image">
+                        <img src="Images/Lazada-Logo.png" alt="Lazada Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Lazada</h3>
+                        <p>Lazada is one of the top online shopping destinations in the Philippines. It offers a wide
+                            range of products from electronics to home essentials with frequent sales and promotions.
+                        </p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-tags"></i> Daily Deals</span>
+                            <span><i class="fas fa-box"></i> Fast Delivery</span>
+                            <span><i class="fas fa-undo"></i> Easy Returns</span>
+                        </div>
+                        <a href="https://www.lazada.com.ph" target="_blank" class="visit-btn">Visit Lazada</a>
+                    </div>
+                </div>
+
+
+                <div id="amazon-card" class="platform-card featured" data-category="featured international">
+                    <div class="rank-badge">3</div>
+                    <div class="platform-image">
+                        <img src="Images/Amazon-Logo.png" alt="Amazon Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Amazon</h3>
+                        <p>Amazon offers international shipping to the Philippines with a vast selection of products.
+                            While shipping may take longer, the product variety is unparalleled.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-globe"></i> Global Selection</span>
+                            <span><i class="fas fa-star"></i> Customer Reviews</span>
+                            <span><i class="fas fa-award"></i> Trusted Brand</span>
+                        </div>
+                        <a href="https://www.amazon.com" target="_blank" class="visit-btn">Visit Amazon</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">4</div>
+                    <div class="platform-image">
+                        <img src="Images/Zalora-Logo.png" alt="Zalora Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Zalora</h3>
+                        <p>Zalora is the leading online fashion retailer in the Philippines. It offers a wide range of
+                            clothing, shoes, and accessories from both local and international brands.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-tshirt"></i> Fashion Focus</span>
+                            <span><i class="fas fa-undo"></i> 30-Day Return</span>
+                            <span><i class="fas fa-truck"></i> Next Day Delivery</span>
+                        </div>
+                        <a href="https://www.zalora.com.ph" target="_blank" class="visit-btn">Visit Zalora</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">5</div>
+                    <div class="platform-image">
+                        <img src="Images/Shein-Logo.png" alt="Shein Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Shein</h3>
+                        <p>Shein offers trendy and affordable fashion for women, men, and kids. With frequent new
+                            arrivals and sales, it's a favorite among fashion-forward Filipinos.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-shopping-bag"></i> Trendy Styles</span>
+                            <span><i class="fas fa-piggy-bank"></i> Affordable</span>
+                            <span><i class="fas fa-sync"></i> New Arrivals Daily</span>
+                        </div>
+                        <a href="https://www.shein.com" target="_blank" class="visit-btn">Visit Shein</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">6</div>
+                    <div class="platform-image">
+                        <img src="Images/Tiktok-Logo.png" alt="TikTok Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>TikTok Shop</h3>
+                        <p>TikTok Shop has rapidly grown in popularity in the Philippines, allowing users to shop
+                            directly from TikTok videos and live streams with special discounts and promotions.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-video"></i> Live Shopping</span>
+                            <span><i class="fas fa-clock"></i> Flash Deals</span>
+                            <span><i class="fas fa-rocket"></i> Viral Products</span>
+                        </div>
+                        <a href="https://tiktokshop.ph" target="_blank" class="visit-btn">Visit TikTok Shop</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="international">
+                    <div class="rank-badge">7</div>
+                    <div class="platform-image">
+                        <img src="Images/Temu-Logo.png" alt="Temu Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Temu</h3>
+                        <p>Temu offers extremely affordable products directly from manufacturers with free shipping on
+                            many items. It has gained popularity for its incredibly low prices across various
+                            categories.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-tag"></i> Ultra Low Prices</span>
+                            <span><i class="fas fa-shipping-fast"></i> Free Shipping</span>
+                            <span><i class="fas fa-industry"></i> Factory Direct</span>
+                        </div>
+                        <a href="https://temu.com" target="_blank" class="visit-btn">Visit Temu</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">8</div>
+                    <div class="platform-image">
+                        <img src="Images/Instagram-Logo.png" alt="Instagram Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Instagram Shopping</h3>
+                        <p>Instagram Shopping allows users to discover and purchase products directly through the
+                            Instagram app, with seamless integration from posts, stories, and Reels to checkout.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-camera"></i> Visual Discovery</span>
+                            <span><i class="fas fa-hashtag"></i> Influencer Finds</span>
+                            <span><i class="fas fa-shopping-cart"></i> In-App Checkout</span>
+                        </div>
+                        <a href="https://instagram.com" target="_blank" class="visit-btn">Visit Instagram Shopping</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="international">
+                    <div class="rank-badge">9</div>
+                    <div class="platform-image">
+                        <img src="Images/AliExpress-Logo.png" alt="AliExpress Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>AliExpress</h3>
+                        <p>AliExpress connects Filipino shoppers with Chinese manufacturers and sellers, offering a
+                            massive selection of products at competitive prices with various shipping options.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-warehouse"></i> Massive Selection</span>
+                            <span><i class="fas fa-dollar-sign"></i> Competitive Prices</span>
+                            <span><i class="fas fa-shipping-fast"></i> Multiple Shipping</span>
+                        </div>
+                        <a href="https://aliexpress.com" target="_blank" class="visit-btn">Visit AliExpress</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="international">
+                    <div class="rank-badge">10</div>
+                    <div class="platform-image">
+                        <img src="Images/Etsy-Logo.png" alt="Etsy Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Etsy</h3>
+                        <p>Etsy is a global marketplace for unique and creative goods, connecting buyers with
+                            independent sellers around the world. Perfect for handmade, vintage, and custom items.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-hand-sparkles"></i> Handmade Items</span>
+                            <span><i class="fas fa-gem"></i> Vintage Finds</span>
+                            <span><i class="fas fa-palette"></i> Custom Creations</span>
+                        </div>
+                        <a href="https://etsy.com" target="_blank" class="visit-btn">Visit Etsy</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="international">
+                    <div class="rank-badge">11</div>
+                    <div class="platform-image">
+                        <img src="Images/Nike-Logo.png" alt="Nike Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Nike</h3>
+                        <p>Nike offers a wide range of athletic shoes, apparel, and accessories. Shop the latest
+                            releases and classic styles with official Philippine delivery.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-running"></i> Athletic Gear</span>
+                            <span><i class="fas fa-bolt"></i> Latest Releases</span>
+                            <span><i class="fas fa-shoe-prints"></i> Official Store</span>
+                        </div>
+                        <a href="https://www.nike.com/ph" target="_blank" class="visit-btn">Visit Nike</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">12</div>
+                    <div class="platform-image">
+                        <img src="Images/Facebook-Logo.png" alt="Facebook Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Facebook Marketplace</h3>
+                        <p>Facebook Marketplace allows users to buy and sell items within their local community. It's
+                            integrated with Facebook, making it easy to connect with sellers and see mutual friends.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-users"></i> Local Community</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Location-based</span>
+                            <span><i class="fas fa-handshake"></i> Direct Messaging</span>
+                        </div>
+                        <a href="https://www.facebook.com/marketplace" target="_blank" class="visit-btn">Visit Facebook
+                            Marketplace</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">13</div>
+                    <div class="platform-image">
+                        <img src="Images/UNIQLO-Logo.png" alt="UNIQLO Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>UNIQLO</h3>
+                        <p>UNIQLO offers high-quality, affordable casual wear for everyone. Known for their LifeWear
+                            philosophy, they provide simple, well-made clothing that fits everyone's lifestyle.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-tshirt"></i> Quality Basics</span>
+                            <span><i class="fas fa-leaf"></i> LifeWear Philosophy</span>
+                            <span><i class="fas fa-sync"></i> Seasonal Collections</span>
+                        </div>
+                        <a href="https://www.uniqlo.com/ph" target="_blank" class="visit-btn">Visit UNIQLO</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="international">
+                    <div class="rank-badge">14</div>
+                    <div class="platform-image">
+                        <img src="Images/Galleon.ph-Logo.webp" alt="Galleon Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Galleon.PH</h3>
+                        <p>Galleon.PH is the #1 online shopping site in the Philippines for products from the USA. They
+                            offer a convenient way to shop from US brands and have items delivered to your doorstep.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-flag-usa"></i> US Products</span>
+                            <span><i class="fas fa-shipping-fast"></i> Direct Shipping</span>
+                            <span><i class="fas fa-boxes"></i> Wide Selection</span>
+                        </div>
+                        <a href="https://www.galleon.ph" target="_blank" class="visit-btn">Visit Galleon.PH</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">15</div>
+                    <div class="platform-image">
+                        <img src="Images/Carousell-Logo.png" alt="Carousell Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Carousell</h3>
+                        <p>Carousell is a community marketplace where you can buy and sell items directly with other
+                            users. It's great for finding unique items and bargains.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-users"></i> Community Driven</span>
+                            <span><i class="fas fa-search"></i> Easy Search</span>
+                            <span><i class="fas fa-handshake"></i> Direct Deals</span>
+                        </div>
+                        <a href="https://www.carousell.com.ph" target="_blank" class="visit-btn">Visit Carousell</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="international">
+                    <div class="rank-badge">16</div>
+                    <div class="platform-image">
+                        <img src="Images/EBay-Logo.png" alt="eBay Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>eBay</h3>
+                        <p>eBay connects buyers and sellers from around the world. While not as popular locally, it's a
+                            great platform for finding rare and collectible items.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-gavel"></i> Auction System</span>
+                            <span><i class="fas fa-globe-asia"></i> Global Sellers</span>
+                            <span><i class="fas fa-gem"></i> Rare Finds</span>
+                        </div>
+                        <a href="https://www.ebay.com" target="_blank" class="visit-btn">Visit eBay</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="shopping-tips" class="shopping-tips" style="display: none;">
+            <h2>Smart Shopping Tips</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-search"></i>
+                    <h3>Compare Prices</h3>
+                    <p>Check multiple platforms before making a purchase to ensure you're getting the best deal.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-star"></i>
+                    <h3>Read Reviews</h3>
+                    <p>Always check product reviews and ratings from other customers before buying.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Secure Payments</h3>
+                    <p>Use secure payment methods and avoid sharing sensitive information unnecessarily.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-truck"></i>
+                    <h3>Check Shipping</h3>
+                    <p>Review shipping options, costs, and delivery times before finalizing your order.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="shipping-guide" class="shopping-tips" style="display: none;">
+            <h2>Shipping Guide</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-clock"></i>
+                    <h3>Delivery Times</h3>
+                    <p>Local deliveries: 3-7 days. International: 2-4 weeks depending on origin.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h3>Shipping Costs</h3>
+                    <p>Free shipping often available for minimum purchases. International shipping varies.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-box"></i>
+                    <h3>Package Tracking</h3>
+                    <p>Most platforms provide tracking numbers for monitoring your shipment.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-undo"></i>
+                    <h3>Returns & Refunds</h3>
+                    <p>Check return policies before purchasing. Most offer 7-30 day return windows.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="safety-tips" class="shopping-tips" style="display: none;">
+            <h2>Safety Tips</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-lock"></i>
+                    <h3>Secure Websites</h3>
+                    <p>Always check for HTTPS in the URL before entering payment information.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-user-shield"></i>
+                    <h3>Seller Verification</h3>
+                    <p>Buy from verified sellers with good ratings and reviews.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Payment Safety</h3>
+                    <p>Use secure payment methods like credit cards or verified payment gateways.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Avoid Scams</h3>
+                    <p>Be wary of deals that seem too good to be true and never share OTPs.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="discount-codes" class="shopping-tips" style="display: none;">
+            <h2>Discount Codes</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-tag"></i>
+                    <h3>Welcome Discounts</h3>
+                    <p>New users often get 10-20% off first purchase on most platforms.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-birthday-cake"></i>
+                    <h3>Birthday Promos</h3>
+                    <p>Register your birthday for special discounts during your birth month.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Seasonal Sales</h3>
+                    <p>Major sales during 11.11, 12.12, Black Friday, and Christmas seasons.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>App-Only Deals</h3>
+                    <p>Download mobile apps for exclusive app-only discounts and vouchers.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sale-calendar" class="shopping-tips" style="display: none;">
+            <h2>Sales Calendar 2025</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h3>January</h3>
+                    <p>New Year Sales - Up to 70% off on various categories.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-heart"></i>
+                    <h3>February</h3>
+                    <p>Valentine's Day Sales - Special deals on gifts and fashion.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>June-July</h3>
+                    <p>Back-to-School Sales - Discounts on electronics and supplies.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-gift"></i>
+                    <h3>November-December</h3>
+                    <p>11.11, 12.12, Christmas Sales - Biggest discounts of the year.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="video-guides" class="video-section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-video"></i> Shopping Guide Videos</h2>
+                <div class="section-subtitle">Learn how to shop smarter with these helpful tutorials</div>
+
+                <div class="video-container">
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source src="videos/Online Shopping Advice.mp4" type="video/mp4">
+                                </video>
+                                <div class="video-duration">5:30</div>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">Online Shopping Tips and Advices</h3>
+                                <p class="video-desc">Learn essential tips for safe and efficient online shopping in the
+                                    Philippines.</p>
+                                <div class="video-meta">
+                                    <span><i class="far fa-eye"></i> 15.2K views</span>
+                                    <span><i class="far fa-calendar"></i> 2 weeks ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source src="videos/Cash on Delivery (COD)_ A Simple Guide.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">COD (cash-on-Delivery) Safety Guide</h3>
+                                <p class="video-desc">How to safely use cash on delivery services when shopping online.
+                                </p>
+                                <div class="video-meta">
+                                    <span><i class="far fa-eye"></i> 22.5K views</span>
+                                    <span><i class="far fa-calendar"></i> 1 month ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source src="videos/3 Online Shopping Hacks to Save you Money!.mp4"
+                                        type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">Tips in Finding the Best Discounts</h3>
+                                <p class="video-desc">Tricks to find promo codes, vouchers, and special deals on any
+                                    shopping platforms.</p>
+                                <div class="video-meta">
+                                    <span><i class="far fa-eye"></i> 18.9K views</span>
+                                    <span><i class="far fa-calendar"></i> 3 weeks ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source
+                                        src="videos/MGA DAPAT MALAMAN NG ONLINE SELLER SA PAGPAPADALA NG ITEMS __  SHIPPING & DELIVERY OPTIONS.mp4"
+                                        type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">Tracking, Shipping and Delivery Explained</h3>
+                                <p class="video-desc">Understanding shipping options, tracking, and handling delivery
+                                    issues.</p>
+                                <div class="video-meta">
+                                    <span><i class="far fa-eye"></i> 12.7K views</span>
+                                    <span><i class="far fa-calendar"></i> 1 week ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="platform-reviews" class="video-section review-section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-star"></i> Platform Reviews & Comparisons</h2>
+                <div class="section-subtitle">In-depth reviews and comparisons of popular shopping platforms</div>
+
+                <div class="video-container">
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source
+                                        src="videos/LAZADA vs SHOPEE SAAN MAS MAGANDA BUMILI AT MAG BENTA – Seller Tips (Which is Better).mp4"
+                                        type="video/mp4">
+                                </video>
+                                <div class="video-badge">Comparison</div>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">Shopee vs Lazada: 2025 Comparison</h3>
+                                <p class="video-desc">Detailed comparison of the two biggest e-commerce platforms in the
+                                    Philippines.</p>
+                                <div class="video-meta">
+                                    <span><i class="fas fa-trophy"></i> Featured</span>
+                                    <span><i class="far fa-clock"></i> 12 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source src="videos/Etsy Vs Ebay Vs Amazon For Selling (UPDATED).mp4"
+                                        type="video/mp4">
+                                </video>
+                                <div class="video-badge">Review</div>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">International Shopping Platforms Review</h3>
+                                <p class="video-desc">Amazon, AliExpress, and Etsy - which is best for Filipino
+                                    shoppers?</p>
+                                <div class="video-meta">
+                                    <span><i class="fas fa-globe"></i> International</span>
+                                    <span><i class="far fa-clock"></i> 2 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source src="videos/Shein and Zalora Haul _ Satisfied online buyer.mp4"
+                                        type="video/mp4">
+                                </video>
+                                <div class="video-badge">Guide</div>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">Best Fashion Shopping Platforms</h3>
+                                <p class="video-desc">Zalora, Shein, and other fashion shopping apps being compared for
+                                    fashion lovers.</p>
+                                <div class="video-meta">
+                                    <span><i class="fas fa-tshirt"></i> Fashion</span>
+                                    <span><i class="far fa-clock"></i> 11 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cart" class="shopping-tips" style="display: none;">
+            <h2><i class="fas fa-shopping-cart"></i> Your Shopping Cart</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-box"></i>
+                    <h3>Multiple Items in Cart</h3>
+                    <p>Your cart contains items from different shopping platforms.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-tags"></i>
+                    <h3>Total: N/A</h3>
+                    <p>Including shipping and applicable taxes.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Free Shipping</h3>
+                    <p>You qualify for free shipping on orders above ₱500.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-gift"></i>
+                    <h3>2 Vouchers Applied</h3>
+                    <p>You've saved ₱TBA with applied discount vouchers.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2><i class="fas fa-info-circle"></i> About This Guide</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-bullseye"></i>
+                    <h3>Our Mission</h3>
+                    <p>To help Filipino shoppers make informed decisions when shopping online.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Updated Information</h3>
+                    <p>All platform information is regularly reviewed and updated for accuracy.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Unbiased Reviews</h3>
+                    <p>We provide honest, unbiased reviews based on user experience and research.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-users"></i>
+                    <h3>Community Driven</h3>
+                    <p>Recommendations based on thousands of Filipino shoppers' experiences.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <p><strong>Created by: Cyril Walter M. Custodio</strong></p>
+                <p>This website goals to guide in a responsive buying and selling items in online shopping platforms in
+                    the Philippines.</p>
+                <p>Last updated: 8th of December, 2025. Monday.</p>
+            </div>
+        </section>
+    </main>
+
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Top Online Shopping Platforms in the Philippines | Cyril Walter M. Custodio</p>
+            <div class="social-links">
+                <a href="i2.html"><i class='fas fa-globe'></i></a>
+                <a href="https://www.facebook.com/cyril.walter.momoadelante.custodio/" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://x.com/Bioberm0" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/cyrilwaltermomocustodio?igsh=OW1zb2pxNGhmbWl4" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@mowww-p1s" target="_blank"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="s.js"></script>
+    <script src="s2.js"></script>
+</body>
+</html>

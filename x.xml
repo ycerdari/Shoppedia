@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shopping-platforms>
+    <platform>
+        <id>shopee-card</id>
+        <rank>1</rank>
+        <name>Shopee</name>
+        <logo>Images/Shopee-Logo.png</logo>
+        <description>Shopee is the leading e-commerce platform in Southeast Asia and Taiwan. It offers a seamless shopping experience with free shipping, cash-on-delivery, and buyer protection.</description>
+        <category>featured local</category>
+        <url>https://shopee.ph</url>
+        <features>
+            <feature>Free Shipping</feature>
+            <feature>Mobile App</feature>
+            <feature>Buyer Protection</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>lazada-card</id>
+        <rank>2</rank>
+        <name>Lazada</name>
+        <logo>Images/Lazada-Logo.png</logo>
+        <description>Lazada is one of the top online shopping destinations in the Philippines. It offers a wide range of products from electronics to home essentials with frequent sales and promotions.</description>
+        <category>local featured</category>
+        <url>https://www.lazada.com.ph</url>
+        <features>
+            <feature>Daily Deals</feature>
+            <feature>Fast Delivery</feature>
+            <feature>Easy Returns</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>amazon-card</id>
+        <rank>3</rank>
+        <name>Amazon</name>
+        <logo>Images/Amazon-Logo.png</logo>
+        <description>Amazon offers international shipping to the Philippines with a vast selection of products. While shipping may take longer, the product variety is unparalleled.</description>
+        <category>featured international</category>
+        <url>https://www.amazon.com</url>
+        <features>
+            <feature>Global Selection</feature>
+            <feature>Customer Reviews</feature>
+            <feature>Trusted Brand</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>zalora-card</id>
+        <rank>4</rank>
+        <name>Zalora</name>
+        <logo>Images/Zalora-Logo.png</logo>
+        <description>Zalora is the leading online fashion retailer in the Philippines. It offers a wide range of clothing, shoes, and accessories from both local and international brands.</description>
+        <category>local</category>
+        <url>https://www.zalora.com.ph</url>
+        <features>
+            <feature>Fashion Focus</feature>
+            <feature>30-Day Return</feature>
+            <feature>Next Day Delivery</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>shein-card</id>
+        <rank>5</rank>
+        <name>Shein</name>
+        <logo>Images/Shein-Logo.png</logo>
+        <description>Shein offers trendy and affordable fashion for women, men, and kids. With frequent new arrivals and sales, it's a favorite among fashion-forward Filipinos.</description>
+        <category>local</category>
+        <url>https://www.shein.com</url>
+        <features>
+            <feature>Trendy Styles</feature>
+            <feature>Affordable</feature>
+            <feature>New Arrivals Daily</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>tiktok-shop-card</id>
+        <rank>6</rank>
+        <name>TikTok Shop</name>
+        <logo>Images/Tiktok-Logo.png</logo>
+        <description>TikTok Shop has rapidly grown in popularity in the Philippines, allowing users to shop directly from TikTok videos and live streams with special discounts and promotions.</description>
+        <category>local</category>
+        <url>https://tiktokshop.ph</url>
+        <features>
+            <feature>Live Shopping</feature>
+            <feature>Flash Deals</feature>
+            <feature>Viral Products</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>temu-card</id>
+        <rank>7</rank>
+        <name>Temu</name>
+        <logo>Images/Temu-Logo.png</logo>
+        <description>Temu offers extremely affordable products directly from manufacturers with free shipping on many items. It has gained popularity for its incredibly low prices across various categories.</description>
+        <category>international</category>
+        <url>https://temu.com</url>
+        <features>
+            <feature>Ultra Low Prices</feature>
+            <feature>Free Shipping</feature>
+            <feature>Factory Direct</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>instagram-card</id>
+        <rank>8</rank>
+        <name>Instagram Shopping</name>
+        <logo>Images/Instagram-Logo.png</logo>
+        <description>Instagram Shopping allows users to discover and purchase products directly through the Instagram app, with seamless integration from posts, stories, and Reels to checkout.</description>
+        <category>local</category>
+        <url>https://instagram.com</url>
+        <features>
+            <feature>Visual Discovery</feature>
+            <feature>Influencer Finds</feature>
+            <feature>In-App Checkout</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>aliexpress-card</id>
+        <rank>9</rank>
+        <name>AliExpress</name>
+        <logo>Images/AliExpress-Logo.png</logo>
+        <description>AliExpress connects Filipino shoppers with Chinese manufacturers and sellers, offering a massive selection of products at competitive prices with various shipping options.</description>
+        <category>international</category>
+        <url>https://aliexpress.com</url>
+        <features>
+            <feature>Massive Selection</feature>
+            <feature>Competitive Prices</feature>
+            <feature>Multiple Shipping</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>etsy-card</id>
+        <rank>10</rank>
+        <name>Etsy</name>
+        <logo>Images/Etsy-Logo.png</logo>
+        <description>Etsy is a global marketplace for unique and creative goods, connecting buyers with independent sellers around the world. Perfect for handmade, vintage, and custom items.</description>
+        <category>international</category>
+        <url>https://etsy.com</url>
+        <features>
+            <feature>Handmade Items</feature>
+            <feature>Vintage Finds</feature>
+            <feature>Custom Creations</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>nike-card</id>
+        <rank>11</rank>
+        <name>Nike</name>
+        <logo>Images/Nike-Logo.png</logo>
+        <description>Nike offers a wide range of athletic shoes, apparel, and accessories. Shop the latest releases and classic styles with official Philippine delivery.</description>
+        <category>international</category>
+        <url>https://www.nike.com/ph</url>
+        <features>
+            <feature>Athletic Gear</feature>
+            <feature>Latest Releases</feature>
+            <feature>Official Store</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>facebook-marketplace-card</id>
+        <rank>12</rank>
+        <name>Facebook Marketplace</name>
+        <logo>Images/Facebook-Logo.png</logo>
+        <description>Facebook Marketplace allows users to buy and sell items within their local community. It's integrated with Facebook, making it easy to connect with sellers and see mutual friends.</description>
+        <category>local</category>
+        <url>https://www.facebook.com/marketplace</url>
+        <features>
+            <feature>Local Community</feature>
+            <feature>Location-based</feature>
+            <feature>Direct Messaging</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>uniqlo-card</id>
+        <rank>13</rank>
+        <name>UNIQLO</name>
+        <logo>Images/UNIQLO-Logo.png</logo>
+        <description>UNIQLO offers high-quality, affordable casual wear for everyone. Known for their LifeWear philosophy, they provide simple, well-made clothing that fits everyone's lifestyle.</description>
+        <category>local</category>
+        <url>https://www.uniqlo.com/ph</url>
+        <features>
+            <feature>Quality Basics</feature>
+            <feature>LifeWear Philosophy</feature>
+            <feature>Seasonal Collections</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>galleon-card</id>
+        <rank>14</rank>
+        <name>Galleon.PH</name>
+        <logo>Images/Galleon.ph-Logo.webp</logo>
+        <description>Galleon.PH is the #1 online shopping site in the Philippines for products from the USA. They offer a convenient way to shop from US brands and have items delivered to your doorstep.</description>
+        <category>international</category>
+        <url>https://www.galleon.ph</url>
+        <features>
+            <feature>US Products</feature>
+            <feature>Direct Shipping</feature>
+            <feature>Wide Selection</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>carousell-card</id>
+        <rank>15</rank>
+        <name>Carousell</name>
+        <logo>Images/Carousell-Logo.png</logo>
+        <description>Carousell is a community marketplace where you can buy and sell items directly with other users. It's great for finding unique items and bargains.</description>
+        <category>local</category>
+        <url>https://www.carousell.com.ph</url>
+        <features>
+            <feature>Community Driven</feature>
+            <feature>Easy Search</feature>
+            <feature>Direct Deals</feature>
+        </features>
+    </platform>
+    <platform>
+        <id>ebay-card</id>
+        <rank>16</rank>
+        <name>eBay</name>
+        <logo>Images/EBay-Logo.png</logo>
+        <description>eBay connects buyers and sellers from around the world. While not as popular locally, it's a great platform for finding rare and collectible items.</description>
+        <category>international</category>
+        <url>https://www.ebay.com</url>
+        <features>
+            <feature>Auction System</feature>
+            <feature>Global Sellers</feature>
+            <feature>Rare Finds</feature>
+        </features>
+    </platform>
+</shopping-platforms>

@@ -1,0 +1,3525 @@
+i.html
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Top Online Shopping Platforms in the Philippines</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="s.css">
+    <link rel="stylesheet" href="s2.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-shopping-bag"></i>
+                <h3>C Studio</h3>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+                aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home"><i class="fas fa-home"></i> Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="platformsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-store"></i> Shopping Platforms
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="platformsDropdown">
+                            <li>
+                                <h6 class="dropdown-header">Top Platforms</h6>
+                            </li>
+                            <li><a class="dropdown-item" href="#shopee-card"><i class="fas fa-crown text-warning"></i>
+                                    Shopee <span class="platform-category">(Local)</span></a></li>
+                            <li><a class="dropdown-item" href="#lazada-card"><i class="fas fa-crown text-warning"></i>
+                                    Lazada <span class="platform-category">(Local)</span></a></li>
+                            <li><a class="dropdown-item" href="#amazon-card"><i class="fas fa-crown text-warning"></i>
+                                    Amazon <span class="platform-category">(International)</span></a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li>
+                                <h6 class="dropdown-header">Filter Platforms</h6>
+                            </li>
+                            <li><a class="dropdown-item filter-nav" href="#platforms-section" data-filter="all"><i
+                                        class="fas fa-th-large"></i> All Platforms</a></li>
+                            <li><a class="dropdown-item filter-nav" href="#platforms-section" data-filter="local"><i
+                                        class="fas fa-map-marker-alt"></i> Local Platforms</a></li>
+                            <li><a class="dropdown-item filter-nav" href="#platforms-section"
+                                    data-filter="international"><i class="fas fa-globe"></i> International</a></li>
+                            <li><a class="dropdown-item filter-nav" href="#platforms-section" data-filter="featured"><i
+                                        class="fas fa-star"></i> Featured</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#video-guides"><i class="fas fa-video"></i> Video Guides</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#platform-reviews"><i class="fas fa-star"></i> Reviews</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="resourcesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-life-ring"></i> Resources
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="resourcesDropdown">
+                            <li><a class="dropdown-item" href="#shopping-tips"><i class="fas fa-tags"></i> Shopping
+                                    Tips</a></li>
+                            <li><a class="dropdown-item" href="#shipping-guide"><i class="fas fa-shipping-fast"></i>
+                                    Shipping Guide</a></li>
+                            <li><a class="dropdown-item" href="#safety-tips"><i class="fas fa-shield-alt"></i> Safety
+                                    Tips</a></li>
+                            <li><a class="dropdown-item" href="#discount-codes"><i class="fas fa-percent"></i> Discount
+                                    Codes</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#sale-calendar"><i class="fas fa-calendar-alt"></i> Sale
+                                    Calendar</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about"><i class="fas fa-info-circle"></i> About</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex navbar-search" onsubmit="return false;">
+                    <div class="input-group">
+                        <input class="form-control search-input" type="search" placeholder="Search platforms..." aria-label="Search" id="searchInput">
+                        <button class="btn btn-outline-light search-btn" type="button">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </form>
+
+                <div class="d-flex">
+                    <a href="#cart" class="nav-link cart-icon" title="Shopping Cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-badge">3</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home">
+        <div class="container">
+            <h1>Most Popular Online Shopping Platforms in the Philippines</h1>
+            <p>Discover the best e-commerce platforms for your shopping needs.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <h2><br>Shop Smarter, Not Harder</h2>
+            <p>From electronics to fashion, these platforms offer a wide range of products with secure payment options
+                and fast delivery across the Philippines.</p>
+        </section>
+
+        <div id="platforms-section">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All Platforms</button>
+                <button class="filter-btn" data-filter="featured">Featured</button>
+                <button class="filter-btn" data-filter="local">Local</button>
+                <button class="filter-btn" data-filter="international">International</button>
+            </div>
+
+            <div class="platforms-container">
+                <div id="shopee-card" class="platform-card featured" data-category="featured local">
+                    <div class="rank-badge">1</div>
+                    <div class="platform-image">
+                        <img src="Images/Shopee-Logo.png" alt="Shopee Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Shopee</h3>
+                        <p>Shopee is the leading e-commerce platform in Southeast Asia and Taiwan. It offers a seamless
+                            shopping experience with free shipping, cash-on-delivery, and buyer protection.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-shipping-fast"></i> Free Shipping</span>
+                            <span><i class="fas fa-mobile-alt"></i> Mobile App</span>
+                            <span><i class="fas fa-shield-alt"></i> Buyer Protection</span>
+                        </div>
+                        <a href="https://shopee.ph" target="_blank" class="visit-btn">Visit Shopee</a>
+                    </div>
+                </div>
+
+                <div id="lazada-card" class="platform-card featured" data-category="local featured">
+                    <div class="rank-badge">2</div>
+                    <div class="platform-image">
+                        <img src="Images/Lazada-Logo.png" alt="Lazada Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Lazada</h3>
+                        <p>Lazada is one of the top online shopping destinations in the Philippines. It offers a wide
+                            range of products from electronics to home essentials with frequent sales and promotions.
+                        </p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-tags"></i> Daily Deals</span>
+                            <span><i class="fas fa-box"></i> Fast Delivery</span>
+                            <span><i class="fas fa-undo"></i> Easy Returns</span>
+                        </div>
+                        <a href="https://www.lazada.com.ph" target="_blank" class="visit-btn">Visit Lazada</a>
+                    </div>
+                </div>
+
+
+                <div id="amazon-card" class="platform-card featured" data-category="featured international">
+                    <div class="rank-badge">3</div>
+                    <div class="platform-image">
+                        <img src="Images/Amazon-Logo.png" alt="Amazon Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Amazon</h3>
+                        <p>Amazon offers international shipping to the Philippines with a vast selection of products.
+                            While shipping may take longer, the product variety is unparalleled.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-globe"></i> Global Selection</span>
+                            <span><i class="fas fa-star"></i> Customer Reviews</span>
+                            <span><i class="fas fa-award"></i> Trusted Brand</span>
+                        </div>
+                        <a href="https://www.amazon.com" target="_blank" class="visit-btn">Visit Amazon</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">4</div>
+                    <div class="platform-image">
+                        <img src="Images/Zalora-Logo.png" alt="Zalora Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Zalora</h3>
+                        <p>Zalora is the leading online fashion retailer in the Philippines. It offers a wide range of
+                            clothing, shoes, and accessories from both local and international brands.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-tshirt"></i> Fashion Focus</span>
+                            <span><i class="fas fa-undo"></i> 30-Day Return</span>
+                            <span><i class="fas fa-truck"></i> Next Day Delivery</span>
+                        </div>
+                        <a href="https://www.zalora.com.ph" target="_blank" class="visit-btn">Visit Zalora</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">5</div>
+                    <div class="platform-image">
+                        <img src="Images/Shein-Logo.png" alt="Shein Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Shein</h3>
+                        <p>Shein offers trendy and affordable fashion for women, men, and kids. With frequent new
+                            arrivals and sales, it's a favorite among fashion-forward Filipinos.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-shopping-bag"></i> Trendy Styles</span>
+                            <span><i class="fas fa-piggy-bank"></i> Affordable</span>
+                            <span><i class="fas fa-sync"></i> New Arrivals Daily</span>
+                        </div>
+                        <a href="https://www.shein.com" target="_blank" class="visit-btn">Visit Shein</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">6</div>
+                    <div class="platform-image">
+                        <img src="Images/Tiktok-Logo.png" alt="TikTok Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>TikTok Shop</h3>
+                        <p>TikTok Shop has rapidly grown in popularity in the Philippines, allowing users to shop
+                            directly from TikTok videos and live streams with special discounts and promotions.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-video"></i> Live Shopping</span>
+                            <span><i class="fas fa-clock"></i> Flash Deals</span>
+                            <span><i class="fas fa-rocket"></i> Viral Products</span>
+                        </div>
+                        <a href="https://tiktokshop.ph" target="_blank" class="visit-btn">Visit TikTok Shop</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="international">
+                    <div class="rank-badge">7</div>
+                    <div class="platform-image">
+                        <img src="Images/Temu-Logo.png" alt="Temu Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Temu</h3>
+                        <p>Temu offers extremely affordable products directly from manufacturers with free shipping on
+                            many items. It has gained popularity for its incredibly low prices across various
+                            categories.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-tag"></i> Ultra Low Prices</span>
+                            <span><i class="fas fa-shipping-fast"></i> Free Shipping</span>
+                            <span><i class="fas fa-industry"></i> Factory Direct</span>
+                        </div>
+                        <a href="https://temu.com" target="_blank" class="visit-btn">Visit Temu</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">8</div>
+                    <div class="platform-image">
+                        <img src="Images/Instagram-Logo.png" alt="Instagram Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Instagram Shopping</h3>
+                        <p>Instagram Shopping allows users to discover and purchase products directly through the
+                            Instagram app, with seamless integration from posts, stories, and Reels to checkout.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-camera"></i> Visual Discovery</span>
+                            <span><i class="fas fa-hashtag"></i> Influencer Finds</span>
+                            <span><i class="fas fa-shopping-cart"></i> In-App Checkout</span>
+                        </div>
+                        <a href="https://instagram.com" target="_blank" class="visit-btn">Visit Instagram Shopping</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="international">
+                    <div class="rank-badge">9</div>
+                    <div class="platform-image">
+                        <img src="Images/AliExpress-Logo.png" alt="AliExpress Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>AliExpress</h3>
+                        <p>AliExpress connects Filipino shoppers with Chinese manufacturers and sellers, offering a
+                            massive selection of products at competitive prices with various shipping options.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-warehouse"></i> Massive Selection</span>
+                            <span><i class="fas fa-dollar-sign"></i> Competitive Prices</span>
+                            <span><i class="fas fa-shipping-fast"></i> Multiple Shipping</span>
+                        </div>
+                        <a href="https://aliexpress.com" target="_blank" class="visit-btn">Visit AliExpress</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="international">
+                    <div class="rank-badge">10</div>
+                    <div class="platform-image">
+                        <img src="Images/Etsy-Logo.png" alt="Etsy Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Etsy</h3>
+                        <p>Etsy is a global marketplace for unique and creative goods, connecting buyers with
+                            independent sellers around the world. Perfect for handmade, vintage, and custom items.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-hand-sparkles"></i> Handmade Items</span>
+                            <span><i class="fas fa-gem"></i> Vintage Finds</span>
+                            <span><i class="fas fa-palette"></i> Custom Creations</span>
+                        </div>
+                        <a href="https://etsy.com" target="_blank" class="visit-btn">Visit Etsy</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="international">
+                    <div class="rank-badge">11</div>
+                    <div class="platform-image">
+                        <img src="Images/Nike-Logo.png" alt="Nike Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Nike</h3>
+                        <p>Nike offers a wide range of athletic shoes, apparel, and accessories. Shop the latest
+                            releases and classic styles with official Philippine delivery.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-running"></i> Athletic Gear</span>
+                            <span><i class="fas fa-bolt"></i> Latest Releases</span>
+                            <span><i class="fas fa-shoe-prints"></i> Official Store</span>
+                        </div>
+                        <a href="https://www.nike.com/ph" target="_blank" class="visit-btn">Visit Nike</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">12</div>
+                    <div class="platform-image">
+                        <img src="Images/Facebook-Logo.png" alt="Facebook Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Facebook Marketplace</h3>
+                        <p>Facebook Marketplace allows users to buy and sell items within their local community. It's
+                            integrated with Facebook, making it easy to connect with sellers and see mutual friends.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-users"></i> Local Community</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Location-based</span>
+                            <span><i class="fas fa-handshake"></i> Direct Messaging</span>
+                        </div>
+                        <a href="https://www.facebook.com/marketplace" target="_blank" class="visit-btn">Visit Facebook
+                            Marketplace</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">13</div>
+                    <div class="platform-image">
+                        <img src="Images/UNIQLO-Logo.png" alt="UNIQLO Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>UNIQLO</h3>
+                        <p>UNIQLO offers high-quality, affordable casual wear for everyone. Known for their LifeWear
+                            philosophy, they provide simple, well-made clothing that fits everyone's lifestyle.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-tshirt"></i> Quality Basics</span>
+                            <span><i class="fas fa-leaf"></i> LifeWear Philosophy</span>
+                            <span><i class="fas fa-sync"></i> Seasonal Collections</span>
+                        </div>
+                        <a href="https://www.uniqlo.com/ph" target="_blank" class="visit-btn">Visit UNIQLO</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="international">
+                    <div class="rank-badge">14</div>
+                    <div class="platform-image">
+                        <img src="Images/Galleon.ph-Logo.webp" alt="Galleon Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Galleon.PH</h3>
+                        <p>Galleon.PH is the #1 online shopping site in the Philippines for products from the USA. They
+                            offer a convenient way to shop from US brands and have items delivered to your doorstep.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-flag-usa"></i> US Products</span>
+                            <span><i class="fas fa-shipping-fast"></i> Direct Shipping</span>
+                            <span><i class="fas fa-boxes"></i> Wide Selection</span>
+                        </div>
+                        <a href="https://www.galleon.ph" target="_blank" class="visit-btn">Visit Galleon.PH</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="local">
+                    <div class="rank-badge">15</div>
+                    <div class="platform-image">
+                        <img src="Images/Carousell-Logo.png" alt="Carousell Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>Carousell</h3>
+                        <p>Carousell is a community marketplace where you can buy and sell items directly with other
+                            users. It's great for finding unique items and bargains.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-users"></i> Community Driven</span>
+                            <span><i class="fas fa-search"></i> Easy Search</span>
+                            <span><i class="fas fa-handshake"></i> Direct Deals</span>
+                        </div>
+                        <a href="https://www.carousell.com.ph" target="_blank" class="visit-btn">Visit Carousell</a>
+                    </div>
+                </div>
+
+                <div class="platform-card" data-category="international">
+                    <div class="rank-badge">16</div>
+                    <div class="platform-image">
+                        <img src="Images/EBay-Logo.png" alt="eBay Logo">
+                    </div>
+                    <div class="platform-content">
+                        <h3>eBay</h3>
+                        <p>eBay connects buyers and sellers from around the world. While not as popular locally, it's a
+                            great platform for finding rare and collectible items.</p>
+                        <div class="platform-features">
+                            <span><i class="fas fa-gavel"></i> Auction System</span>
+                            <span><i class="fas fa-globe-asia"></i> Global Sellers</span>
+                            <span><i class="fas fa-gem"></i> Rare Finds</span>
+                        </div>
+                        <a href="https://www.ebay.com" target="_blank" class="visit-btn">Visit eBay</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="shopping-tips" class="shopping-tips" style="display: none;">
+            <h2>Smart Shopping Tips</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-search"></i>
+                    <h3>Compare Prices</h3>
+                    <p>Check multiple platforms before making a purchase to ensure you're getting the best deal.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-star"></i>
+                    <h3>Read Reviews</h3>
+                    <p>Always check product reviews and ratings from other customers before buying.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Secure Payments</h3>
+                    <p>Use secure payment methods and avoid sharing sensitive information unnecessarily.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-truck"></i>
+                    <h3>Check Shipping</h3>
+                    <p>Review shipping options, costs, and delivery times before finalizing your order.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="shipping-guide" class="shopping-tips" style="display: none;">
+            <h2>Shipping Guide</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-clock"></i>
+                    <h3>Delivery Times</h3>
+                    <p>Local deliveries: 3-7 days. International: 2-4 weeks depending on origin.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h3>Shipping Costs</h3>
+                    <p>Free shipping often available for minimum purchases. International shipping varies.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-box"></i>
+                    <h3>Package Tracking</h3>
+                    <p>Most platforms provide tracking numbers for monitoring your shipment.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-undo"></i>
+                    <h3>Returns & Refunds</h3>
+                    <p>Check return policies before purchasing. Most offer 7-30 day return windows.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="safety-tips" class="shopping-tips" style="display: none;">
+            <h2>Safety Tips</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-lock"></i>
+                    <h3>Secure Websites</h3>
+                    <p>Always check for HTTPS in the URL before entering payment information.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-user-shield"></i>
+                    <h3>Seller Verification</h3>
+                    <p>Buy from verified sellers with good ratings and reviews.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Payment Safety</h3>
+                    <p>Use secure payment methods like credit cards or verified payment gateways.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Avoid Scams</h3>
+                    <p>Be wary of deals that seem too good to be true and never share OTPs.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="discount-codes" class="shopping-tips" style="display: none;">
+            <h2>Discount Codes</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-tag"></i>
+                    <h3>Welcome Discounts</h3>
+                    <p>New users often get 10-20% off first purchase on most platforms.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-birthday-cake"></i>
+                    <h3>Birthday Promos</h3>
+                    <p>Register your birthday for special discounts during your birth month.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Seasonal Sales</h3>
+                    <p>Major sales during 11.11, 12.12, Black Friday, and Christmas seasons.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>App-Only Deals</h3>
+                    <p>Download mobile apps for exclusive app-only discounts and vouchers.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sale-calendar" class="shopping-tips" style="display: none;">
+            <h2>Sales Calendar 2025</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h3>January</h3>
+                    <p>New Year Sales - Up to 70% off on various categories.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-heart"></i>
+                    <h3>February</h3>
+                    <p>Valentine's Day Sales - Special deals on gifts and fashion.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>June-July</h3>
+                    <p>Back-to-School Sales - Discounts on electronics and supplies.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-gift"></i>
+                    <h3>November-December</h3>
+                    <p>11.11, 12.12, Christmas Sales - Biggest discounts of the year.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="video-guides" class="video-section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-video"></i> Shopping Guide Videos</h2>
+                <div class="section-subtitle">Learn how to shop smarter with these helpful tutorials</div>
+
+                <div class="video-container">
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source src="videos/Online Shopping Advice.mp4" type="video/mp4">
+                                </video>
+                                <div class="video-duration">5:30</div>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">Online Shopping Tips and Advices</h3>
+                                <p class="video-desc">Learn essential tips for safe and efficient online shopping in the
+                                    Philippines.</p>
+                                <div class="video-meta">
+                                    <span><i class="far fa-eye"></i> 15.2K views</span>
+                                    <span><i class="far fa-calendar"></i> 2 weeks ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source src="videos/Cash on Delivery (COD)_ A Simple Guide.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">COD (cash-on-Delivery) Safety Guide</h3>
+                                <p class="video-desc">How to safely use cash on delivery services when shopping online.
+                                </p>
+                                <div class="video-meta">
+                                    <span><i class="far fa-eye"></i> 22.5K views</span>
+                                    <span><i class="far fa-calendar"></i> 1 month ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source src="videos/3 Online Shopping Hacks to Save you Money!.mp4"
+                                        type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">Tips in Finding the Best Discounts</h3>
+                                <p class="video-desc">Tricks to find promo codes, vouchers, and special deals on any
+                                    shopping platforms.</p>
+                                <div class="video-meta">
+                                    <span><i class="far fa-eye"></i> 18.9K views</span>
+                                    <span><i class="far fa-calendar"></i> 3 weeks ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source
+                                        src="videos/MGA DAPAT MALAMAN NG ONLINE SELLER SA PAGPAPADALA NG ITEMS __  SHIPPING & DELIVERY OPTIONS.mp4"
+                                        type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">Tracking, Shipping and Delivery Explained</h3>
+                                <p class="video-desc">Understanding shipping options, tracking, and handling delivery
+                                    issues.</p>
+                                <div class="video-meta">
+                                    <span><i class="far fa-eye"></i> 12.7K views</span>
+                                    <span><i class="far fa-calendar"></i> 1 week ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="platform-reviews" class="video-section review-section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-star"></i> Platform Reviews & Comparisons</h2>
+                <div class="section-subtitle">In-depth reviews and comparisons of popular shopping platforms</div>
+
+                <div class="video-container">
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source
+                                        src="videos/LAZADA vs SHOPEE SAAN MAS MAGANDA BUMILI AT MAG BENTA – Seller Tips (Which is Better).mp4"
+                                        type="video/mp4">
+                                </video>
+                                <div class="video-badge">Comparison</div>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">Shopee vs Lazada: 2025 Comparison</h3>
+                                <p class="video-desc">Detailed comparison of the two biggest e-commerce platforms in the
+                                    Philippines.</p>
+                                <div class="video-meta">
+                                    <span><i class="fas fa-trophy"></i> Featured</span>
+                                    <span><i class="far fa-clock"></i> 12 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source src="videos/Etsy Vs Ebay Vs Amazon For Selling (UPDATED).mp4"
+                                        type="video/mp4">
+                                </video>
+                                <div class="video-badge">Review</div>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">International Shopping Platforms Review</h3>
+                                <p class="video-desc">Amazon, AliExpress, and Etsy - which is best for Filipino
+                                    shoppers?</p>
+                                <div class="video-meta">
+                                    <span><i class="fas fa-globe"></i> International</span>
+                                    <span><i class="far fa-clock"></i> 2 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-player">
+                            <div class="video-thumbnail">
+                                <video controls style="width: 100%; height: 200px; border-radius: 10px;">
+                                    <source src="videos/Shein and Zalora Haul _ Satisfied online buyer.mp4"
+                                        type="video/mp4">
+                                </video>
+                                <div class="video-badge">Guide</div>
+                            </div>
+                            <div class="video-info">
+                                <h3 class="video-title">Best Fashion Shopping Platforms</h3>
+                                <p class="video-desc">Zalora, Shein, and other fashion shopping apps being compared for
+                                    fashion lovers.</p>
+                                <div class="video-meta">
+                                    <span><i class="fas fa-tshirt"></i> Fashion</span>
+                                    <span><i class="far fa-clock"></i> 11 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cart" class="shopping-tips" style="display: none;">
+            <h2><i class="fas fa-shopping-cart"></i> Your Shopping Cart</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-box"></i>
+                    <h3>Multiple Items in Cart</h3>
+                    <p>Your cart contains items from different shopping platforms.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-tags"></i>
+                    <h3>Total: N/A</h3>
+                    <p>Including shipping and applicable taxes.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Free Shipping</h3>
+                    <p>You qualify for free shipping on orders above ₱500.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-gift"></i>
+                    <h3>2 Vouchers Applied</h3>
+                    <p>You've saved ₱TBA with applied discount vouchers.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2><i class="fas fa-info-circle"></i> About This Guide</h2>
+            <div class="tips-container">
+                <div class="tip">
+                    <i class="fas fa-bullseye"></i>
+                    <h3>Our Mission</h3>
+                    <p>To help Filipino shoppers make informed decisions when shopping online.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Updated Information</h3>
+                    <p>All platform information is regularly reviewed and updated for accuracy.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Unbiased Reviews</h3>
+                    <p>We provide honest, unbiased reviews based on user experience and research.</p>
+                </div>
+                <div class="tip">
+                    <i class="fas fa-users"></i>
+                    <h3>Community Driven</h3>
+                    <p>Recommendations based on thousands of Filipino shoppers' experiences.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <p><strong>Created by: Cyril Walter M. Custodio</strong></p>
+                <p>This website goals to guide in a responsive buying and selling items in online shopping platforms in
+                    the Philippines.</p>
+                <p>Last updated: 8th of December, 2025. Monday.</p>
+            </div>
+        </section>
+    </main>
+
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Top Online Shopping Platforms in the Philippines | Cyril Walter M. Custodio</p>
+            <div class="social-links">
+                <a href="i2.html"><i class='fas fa-globe'></i></a>
+                <a href="https://www.facebook.com/cyril.walter.momoadelante.custodio/" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://x.com/Bioberm0" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/cyrilwaltermomocustodio?igsh=OW1zb2pxNGhmbWl4" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@mowww-p1s" target="_blank"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="s.js"></script>
+    <script src="s2.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+i2.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Me</title>
+    <link rel="icon" type="image/x-icon" href="pictures/C Logo.avif">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="s3.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="i.html">
+                <i class="fas fa-shopping-bag"></i>
+                <h3>C Studio</h3>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="i.html"><i class="fas fa-home"></i> Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#"><i class="fas fa-user"></i> About Me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="i.html#platforms-section"><i class="fas fa-store"></i> Platforms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-4">
+                    <div class="profile-image-container">
+                        <div class="profile-image">
+                            <img src="pictures/cyril.jpg" alt="Cyril Walter M. Custodio" class="img-fluid">
+                            <div class="image-overlay">
+                                <span>Web Developer & Application Developer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <h1 class="display-4">Cyril Walter M. Custodio</h1>
+                    <p class="lead">Application Developer & Web Developer</p>
+                    <p class="tagline">Helping and serving for the people in highest-quality products and best services.</p>
+                    <div class="hero-badges">
+                        <span class="badge"><i class="fas fa-map-marker-alt"></i> Philippines</span>
+                        <span class="badge"><i class="fas fa-graduation-cap"></i> Web Developer</span>
+                        <span class="badge"><i class="fas fa-graduation-cap"></i> Application Developer</span>
+                        <span class="badge"><i class="fas fa-graduation-cap"></i> Game Developer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        <section id="about" class="mb-5">
+            <h2 class="section-title"><i class="fas fa-user-circle"></i> About Me</h2>
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="about-content">
+                        <p>Hello! I'm Cyril Walter M. Custodio, a passionate web developer and application developer from the Philippines. With years of experience in application development and web development, I've made it my mission to help fellow Filipinos navigate through the world of technologies.</p>    
+                        <p>My journey began as a programmer whose passionate for developing apps and websites for the end-users and consumers. The challenges people face when new applications or websites introduced and confused on its purposes. I started documenting my experiences, writing programs in different computer languages, and provide guides and support throuhout the different contents.</p>
+                        <p>This personal project evolved into C Studio - a comprehensive guide throughout the different platforms used in the Philippines. My goal is to provide unbiased, up-to-date information that helps consumers make informed decisions and get the best value for their goods.</p>
+                        <div class="quote">
+                            <i class="fas fa-quote-left"></i>
+                            <p>Information is for everyone, yet the information 
+                                <br>must be based on facts and evidences.</p>
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="info-card">
+                        <h4><i class="fas fa-info-circle"></i> Quick Facts</h4>
+                        <ul class="facts-list">
+                            <li><i class="fas fa-calendar-check"></i> <strong>Started:</strong> 2023</li>
+                            <li><i class="fas fa-shopping-bag"></i> <strong>Platforms Created:</strong> 10</li>
+                            <li><i class="fas fa-users"></i> <strong>People Helped:</strong> 100</li>
+                            <li><i class="fas fa-star"></i> <strong>Average Rating:</strong> 4.8/5</li>
+                            <li><i class="fas fa-code"></i> <strong>Tech Stack:</strong> HTML, CSS, JS, Java, Python, C, C++, C#, PHP, SQL, Lua, Kotlin, R, Go, Ruby and VB</li>
+                            <li><i class="fas fa-globe"></i> <strong>Focus:</strong> Guides across Platforms</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="expertise" class="mb-5">
+            <h2 class="section-title"><i class="fas fa-cogs"></i> Skills & Expertise</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4>Web Development</h4>
+                        <p>Building responsive, user-friendly websites using modern web technologies including HTML5, CSS3, and JavaScript, as well using PHP for building websites.</p>
+                        <div class="skill-level">
+                            <span class="level-label">Expert Level</span>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class='fas fa-gamepad'></i>
+                        </div>
+                        <h4>Game Development</h4>
+                        <p>I have developed basic games for Roblox platforms using Lua and C++ language. I tried developing games in Minecraft using C++, Java and Python languages.</p>
+                        <div class="skill-level">
+                            <span class="level-label">Expert Level</span>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 81%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class='fas fa-window-maximize'></i>
+                        </div>
+                        <h4>Application Developer</h4>
+                        <p>Have been developed many application-based programs for different usages. Programming languages such as Java, Python, C++, C#, Go, Ruby and Kotlin</p>
+                        <div class="skill-level">
+                            <span class="level-label">Advanced Level</span>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 87%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="mission" class="mb-5">
+            <h2 class="section-title"><i class="fas fa-bullseye"></i> Mission & Vision</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="mission-card">
+                        <div class="mission-icon">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <h3>My Mission</h3>
+                        <p>As a developer, my primary personal mission is to leverage technology as a creative medium for solving meaningful problems and empowering others through efficient, elegant software solutions.</p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Provide unbiased platform reviews.</li>
+                            <li><i class="fas fa-check-circle"></i> Update information regularly.</li>
+                            <li><i class="fas fa-check-circle"></i> Promote safe practices and  services.</li>
+                            <li><i class="fas fa-check-circle"></i> Serving with high-quality and best services.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="vision-card">
+                        <div class="vision-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>My Vision</h3>
+                        <p>To become the one of the most trusted, best-quality of products and services and comprehensive resources information across platforms in the Philippines, recognized for our commitment to accuracy, transparency, and user's empowerment.</p>
+                        <ul>
+                            <li><i class="fas fa-rocket"></i> Expand to cover 50+ platforms.</li>
+                            <li><i class="fas fa-rocket"></i> Launch mobile application.</li>
+                            <li><i class="fas fa-rocket"></i> Build a community for the users.</li>
+                            <li><i class="fas fa-rocket"></i> Partner with user's advocacy groups.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="mb-5">
+            <h2 class="section-title"><i class="fas fa-history"></i> My Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2021</div>
+                    <div class="timeline-content">
+                        <h4>Started Learning Computer-Languages</h4>
+                        <p>Started learning about basic programming languages, mostly in HTML codes in Wikipedia.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2022</div>
+                    <div class="timeline-content">
+                        <h4>Began Documenting Experiences</h4>
+                        <p>Started keeping detailed documenting across different platforms.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2023</div>
+                    <div class="timeline-content">
+                        <h4>website Application</h4>
+                        <p>Started learning and developing websites with the help of the W3School guides and Web Development teachers (HTML, CSS, JS and PHP).</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2024</div>
+                    <div class="timeline-content">
+                        <h4>Application Development</h4>
+                        <p>Started learning and developing applications in Java, C++, C# and Python with the help of my teachers.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2025</div>
+                    <div class="timeline-content">
+                        <h4>Game Development</h4>
+                        <p>I begin developing games in Roblox. Learning, modelling, designing, animating and developing on my own games using Lua language.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="mb-5">
+            <h2 class="section-title"><i class="fas fa-envelope"></i> Get In Touch</h2>
+            <div class="row">
+                <div class="col-lg-8 mb-4">
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-send">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="contact-info">
+                        <h4><i class="fas fa-address-card"></i> Contact Information</h4>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h5>Email</h5>
+                                <p>cyrilwaltermomocustodio01@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h5>Location</h5>
+                                <p>Manila, Philippines</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h5>Response Time</h5>
+                                <p>Within 24-48 hours</p>
+                            </div>
+                        </div>
+                        <div class="social-contact">
+                            <h5>Connect with me:</h5>
+                            <div class="social-icons">
+                                <a href="https://www.facebook.com/cyril.walter.momoadelante.custodio/" class="social-icon"><i class="fab fa-facebook"></i></a>
+                                <a href="https://x.com/Bioberm0" class="social-icon"><i class="fab fa-twitter"></i></a>
+                                <a href="www.linkedin.com/in/cyril-walter-momo-custodio-5bb150378" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/ycerdari" class="social-icon"><i class="fab fa-github"></i></a>
+                                <a href="https://www.youtube.com/@mowww-p1s" class="social-icon"><i class="fab fa-youtube"></i></a>
+                                <a href="https://www.instagram.com/cyrilwaltermomocustodio?igsh=OW1zb2pxNGhmbWl4" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="back-to-main text-center py-5">
+            <h3>Ready to get Smarter?</h3>
+            <p class="mb-4">Explore our comprehensive guide to online shopping platforms in the Philippines</p>
+            <a href="i.html" class="btn btn-main">
+                <i class="fas fa-shopping-bag"></i> Visit Shopping Platforms Guide
+            </a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>C Studio</h4>
+                    <p>Your trusted guides in online platforms in the Philippines. Empowering Filipino users since 2025.</p>
+                    <div class="footer-links">
+                        <a href="i.html">Home</a> | 
+                        <a href="i.html#platforms-section">Platforms</a> | 
+                        <a href="i.html#shopping-tips">Tips</a> | 
+                        <a href="i.html#video-guides">Video Guides</a>
+                    </div>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="copyright">
+                        <p>&copy; 2025 C Studio Guide. All rights reserved.</p>
+                        <p>Created with <i class="fas fa-heart"></i> by C</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="i2.html"><i class='fas fa-globe'></i></a>
+                        <a href="https://www.facebook.com/cyril.walter.momoadelante.custodio/"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com/Bioberm0"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/cyrilwaltermomocustodio?igsh=OW1zb2pxNGhmbWl4"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@mowww-p1s"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="s3.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+s.css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    color: #333;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    text-align: center;
+    padding: 60px 0 40px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: -1;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1s ease;
+}
+
+header p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+    animation: fadeIn 1.5s ease;
+}
+
+main {
+    padding: 40px 0;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.intro h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.intro p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 10px 25px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: white;
+    color: #3498db;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.platforms-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.platform-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.platform-card:nth-child(1) { animation-delay: 0.1s; }
+.platform-card:nth-child(2) { animation-delay: 0.2s; }
+.platform-card:nth-child(3) { animation-delay: 0.3s; }
+.platform-card:nth-child(4) { animation-delay: 0.4s; }
+.platform-card:nth-child(5) { animation-delay: 0.5s; }
+.platform-card:nth-child(6) { animation-delay: 0.6s; }
+.platform-card:nth-child(7) { animation-delay: 0.7s; }
+.platform-card:nth-child(8) { animation-delay: 0.8s; }
+.platform-card:nth-child(9) { animation-delay: 0.9s; }
+.platform-card:nth-child(10) { animation-delay: 1.0s; }
+.platform-card:nth-child(11) { animation-delay: 1.1s; }
+.platform-card:nth-child(12) { animation-delay: 1.2s; }
+.platform-card:nth-child(13) { animation-delay: 1.3s; }
+.platform-card:nth-child(14) { animation-delay: 1.4s; }
+.platform-card:nth-child(15) { animation-delay: 1.5s; }
+.platform-card:nth-child(16) { animation-delay: 1.6s; }
+
+.platform-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.rank-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: linear-gradient(45deg, #ff8a00, #e52e71);
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    z-index: 2;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.platform-image {
+    height: 200px;
+    width: 100%;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    padding: 20px;
+}
+
+.platform-image img {
+    max-width: 80%;
+    max-height: 80%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.platform-card:hover .platform-image img {
+    transform: scale(1.1);
+}
+
+.platform-content {
+    padding: 25px;
+}
+
+.platform-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.platform-content p {
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.platform-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.platform-features span {
+    background: #f8f9fa;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.platform-features i {
+    color: #3498db;
+}
+
+.visit-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #3498db, #2ecc71);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.visit-btn:hover {
+    background: linear-gradient(45deg, #2980b9, #27ae60);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.featured {
+    border: 3px solid #ff8a00;
+    transform: scale(1.05);
+}
+
+.featured .rank-badge {
+    background: linear-gradient(45deg, #ff8a00, #ffcc00);
+}
+
+.featured::after {
+    content: 'FEATURED';
+    position: absolute;
+    top: 15px;
+    right: -30px;
+    background: #ff8a00;
+    color: white;
+    padding: 5px 30px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    transform: rotate(45deg);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.shopping-tips {
+    margin-top: 60px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.shopping-tips h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-size: 2.2rem;
+}
+
+.tips-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.tip {
+    text-align: center;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.tip:hover {
+    transform: translateY(-5px);
+}
+
+.tip i {
+    font-size: 2.5rem;
+    color: #3498db;
+    margin-bottom: 15px;
+}
+
+.tip h3 {
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+footer {
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    color: white;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #3498db;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { 
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to { 
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .platforms-container {
+        grid-template-columns: 1fr;
+    }
+    
+    header h1 {
+        font-size: 2.5rem;
+    }
+    
+    footer .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .tips-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.video-section {
+    margin-top: 60px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.video-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, #ff8a00, #e52e71, #3498db);
+}
+
+.review-section {
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    border: 2px solid #e3e6f0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #2c3e50;
+    font-size: 2.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.section-title i {
+    color: #ff8a00;
+    font-size: 2rem;
+}
+
+.section-subtitle {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #7f8c8d;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.video-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.video-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.video-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.video-player {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.video-thumbnail {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.video-thumbnail video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: #000;
+}
+
+.video-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #ff8a00;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.video-info {
+    padding: 20px;
+}
+
+.video-title {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #2c3e50;
+    line-height: 1.4;
+}
+
+.video-desc {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.video-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #95a5a6;
+    font-size: 0.85rem;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.video-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.video-meta i {
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .video-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .video-section {
+        padding: 25px 20px;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+}
+
+.about-section {
+    margin-top: 60px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    display: block !important;
+}
+
+.about-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-size: 2.2rem;
+}
+
+.about-section .tips-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.no-results-message {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    margin: 30px 0;
+    padding: 40px;
+    text-align: center;
+    color: white;
+    backdrop-filter: blur(10px);
+    border: 2px dashed rgba(255, 255, 255, 0.3);
+}
+
+.no-results-content {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.no-results-content i {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #ff8a00;
+}
+
+.no-results-content h3 {
+    color: white;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.no-results-content p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.clear-search-btn {
+    background: linear-gradient(45deg, #3498db, #2ecc71);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.clear-search-btn:hover {
+    background: linear-gradient(45deg, #2980b9, #27ae60);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.filter-btn[data-filter="search"] {
+    background: linear-gradient(45deg, #ff8a00, #e52e71);
+    color: white;
+}
+
+.filter-btn[data-filter="search"]:hover {
+    background: linear-gradient(45deg, #e52e71, #ff8a00);
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+    50% {
+        transform: scale(1.02);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+}
+
+.search-input:focus {
+    box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.3);
+    border-color: #ffd700;
+}
+
+.search-btn {
+    transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.7);
+    transform: scale(0);
+    animation: ripple-animation 0.6s linear;
+}
+
+@keyframes ripple-animation {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+s2.css
+.navbar-custom {
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 10px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar-brand:hover {
+    color: #ffd700 !important;
+}
+
+.navbar-toggler {
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    padding: 5px 10px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.5);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 500;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffd700 !important;
+    transform: translateY(-2px);
+}
+
+.navbar-nav .nav-link.active {
+    background-color: rgba(255, 215, 0, 0.2);
+    color: #ffd700 !important;
+    border-left: 3px solid #ffd700;
+}
+
+.dropdown-menu {
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f) !important;
+    border: none;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.dropdown-item {
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    color: #ffd700 !important;
+    transform: translateX(5px);
+}
+
+.dropdown-divider {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+header {
+    margin-top: 76px;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: linear-gradient(45deg, #ff8a00, #e52e71);
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    z-index: 100;
+    transition: all 0.3s ease;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.back-to-top:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.platform-category {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-left: 5px;
+}
+
+.navbar-search {
+    max-width: 300px;
+    margin: 0 15px;
+}
+
+.search-input {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    border-radius: 25px;
+    padding: 8px 20px;
+}
+
+.search-input:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.3);
+    border-color: #ffd700;
+}
+
+.search-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.cart-icon {
+    position: relative;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #ff4757;
+    color: white;
+    font-size: 0.7rem;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#platforms-section {
+    padding-top: 20px;
+}
+
+#shopping-tips {
+    padding-top: 20px;
+}
+
+#video-guides {
+    padding-top: 20px;
+}
+
+#platform-reviews {
+    padding-top: 20px;
+}
+
+@media (max-width: 991px) {
+    .navbar-search {
+        max-width: 100%;
+        margin: 10px 0;
+    }
+
+    .navbar-nav {
+        padding: 10px 0;
+    }
+
+    .dropdown-menu {
+        margin: 10px 0;
+        background: rgba(26, 42, 108, 0.95) !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+s3.css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    color: #333;
+    min-height: 100vh;
+    padding-top: 76px;
+}
+
+.navbar-custom {
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 10px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar-brand:hover {
+    color: #ffd700 !important;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 500;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffd700 !important;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                url('pictures/background-image.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 80px 0;
+    margin-bottom: 40px;
+}
+
+.profile-image-container {
+    position: relative;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.profile-image {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.profile-image:hover {
+    transform: translateY(-10px);
+}
+
+.profile-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.image-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.hero-section .lead {
+    font-size: 1.5rem;
+    color: #ffd700;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+.hero-badges {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.badge {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.section-title {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.section-title i {
+    color: #ff8a00;
+}
+
+.about-content {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.about-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.quote {
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 30px;
+    position: relative;
+    text-align: center;
+}
+
+.quote i:first-child {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    font-size: 2rem;
+    color: #ffd700;
+}
+
+.quote i:last-child {
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+    font-size: 2rem;
+    color: #ffd700;
+}
+
+.quote p {
+    font-size: 1.3rem;
+    font-style: italic;
+    margin: 0;
+    color: white;
+}
+
+.info-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.info-card h4 {
+    color: #1a2a6c;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.facts-list {
+    list-style: none;
+    padding: 0;
+}
+
+.facts-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.facts-list li:last-child {
+    border-bottom: none;
+}
+
+.facts-list i {
+    color: #ff8a00;
+    width: 20px;
+}
+
+.skill-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+}
+
+.skill-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(45deg, #ff8a00, #e52e71);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 1.8rem;
+}
+
+.skill-card h4 {
+    color: #1a2a6c;
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.skill-level {
+    margin-top: 20px;
+}
+
+.level-label {
+    display: block;
+    margin-bottom: 5px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.progress {
+    height: 8px;
+    background: #eee;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, #ff8a00, #e52e71);
+}
+
+.mission-card, .vision-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.mission-icon, .vision-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 2rem;
+    color: white;
+}
+
+.mission-icon {
+    background: linear-gradient(45deg, #3498db, #2ecc71);
+}
+
+.vision-icon {
+    background: linear-gradient(45deg, #9b59b6, #e74c3c);
+}
+
+.mission-card h3, .vision-card h3 {
+    color: #1a2a6c;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.mission-card p, .vision-card p {
+    color: #666;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.mission-card ul, .vision-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.mission-card li, .vision-card li {
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mission-card i {
+    color: #2ecc71;
+}
+
+.vision-card i {
+    color: #e74c3c;
+}
+
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 3px;
+    height: 100%;
+    background: linear-gradient(to bottom, #ff8a00, #e52e71);
+}
+
+.timeline-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.timeline-item:nth-child(odd) {
+    flex-direction: row-reverse;
+}
+
+.timeline-date {
+    flex: 0 0 100px;
+    text-align: center;
+    background: linear-gradient(45deg, #ff8a00, #e52e71);
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin: 0 20px;
+    z-index: 1;
+}
+
+.timeline-content {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-content h4 {
+    color: #1a2a6c;
+    margin-bottom: 10px;
+}
+
+.contact-form {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.form-control {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 3px rgba(255, 138, 0, 0.2);
+    border-color: #ff8a00;
+}
+
+.btn-send {
+    background: linear-gradient(45deg, #ff8a00, #e52e71);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-send:hover {
+    background: linear-gradient(45deg, #e52e71, #ff8a00);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.contact-info {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.contact-info h4 {
+    color: #1a2a6c;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.contact-item i {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(45deg, #ff8a00, #e52e71);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.contact-item h5 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.contact-item p {
+    color: #666;
+    margin: 0;
+}
+
+.social-contact {
+    margin-top: 30px;
+}
+
+.social-contact h5 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(45deg, #1a2a6c, #b21f1f);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-icon:hover {
+    background: linear-gradient(45deg, #b21f1f, #1a2a6c);
+    transform: translateY(-5px);
+}
+
+.back-to-main {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.back-to-main h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.back-to-main p {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.btn-main {
+    background: linear-gradient(45deg, #3498db, #2ecc71);
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-main:hover {
+    background: linear-gradient(45deg, #2ecc71, #3498db);
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    color: white;
+}
+
+.footer {
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 40px 0;
+    margin-top: 50px;
+}
+
+.footer h4 {
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #ffd700;
+}
+
+.copyright {
+    margin-bottom: 20px;
+}
+
+.copyright p {
+    margin-bottom: 5px;
+}
+
+.copyright i {
+    color: #ff4757;
+}
+
+.footer-social {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+}
+
+.footer-social a {
+    color: white;
+    font-size: 1.3rem;
+    transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: #ffd700;
+}
+
+@media (max-width: 991px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .timeline::before {
+        left: 30px;
+    }
+    
+    .timeline-item {
+        flex-direction: row !important;
+        margin-left: 60px;
+    }
+    
+    .timeline-date {
+        position: absolute;
+        left: -80px;
+        margin: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 50px 0;
+    }
+    
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .profile-image-container {
+        max-width: 250px;
+        margin-bottom: 30px;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .footer .row > div {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    .footer-social {
+        justify-content: center;
+    }
+    
+    .footer-links {
+        margin-bottom: 30px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+s.js
+document.addEventListener('DOMContentLoaded', function() {
+    
+    const searchInput = document.querySelector('.search-input');
+    const searchBtn = document.querySelector('.search-btn');
+    const platformCards = document.querySelectorAll('.platform-card');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    
+    function performSearch(searchTerm) {
+        searchTerm = searchTerm.toLowerCase().trim();
+        
+        if (!searchTerm) {
+            platformCards.forEach(card => {
+                card.style.display = 'block';
+                card.style.opacity = '1';
+            });
+            
+            filterButtons.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('data-filter') === 'all') {
+                    btn.classList.add('active');
+                }
+            });
+            return;
+        }
+        
+        let foundResults = false;
+        
+        platformCards.forEach(card => {
+            const title = card.querySelector('h3').textContent.toLowerCase();
+            const description = card.querySelector('p').textContent.toLowerCase();
+            const features = card.querySelector('.platform-features').textContent.toLowerCase();
+            
+            if (title.includes(searchTerm) || 
+                description.includes(searchTerm) || 
+                features.includes(searchTerm)) {
+                card.style.display = 'block';
+                card.style.opacity = '1';
+                card.style.animation = 'pulse 0.5s ease';
+                foundResults = true;
+                
+                setTimeout(() => {
+                    card.style.animation = '';
+                }, 500);
+            } else {
+                card.style.display = 'none';
+                card.style.opacity = '0';
+            }
+        });
+        
+        showNoResultsMessage(foundResults, searchTerm);
+        
+        updateFilterButtonsForSearch();
+    }
+    
+    function showNoResultsMessage(foundResults, searchTerm) {
+        const existingMessage = document.querySelector('.no-results-message');
+        if (existingMessage) {
+            existingMessage.remove();
+        }
+        
+        if (!foundResults) {
+            const noResultsDiv = document.createElement('div');
+            noResultsDiv.className = 'no-results-message';
+            noResultsDiv.innerHTML = `
+                <div class="no-results-content">
+                    <i class="fas fa-search"></i>
+                    <h3>No platforms found for "${searchTerm}"</h3>
+                    <p>Try searching with different keywords or browse all platforms.</p>
+                    <button class="clear-search-btn">Show All Platforms</button>
+                </div>
+            `;
+            
+            const platformsSection = document.getElementById('platforms-section');
+            if (platformsSection) {
+                const platformsContainer = platformsSection.querySelector('.platforms-container');
+                if (platformsContainer) {
+                    platformsSection.insertBefore(noResultsDiv, platformsContainer.nextSibling);
+                }
+            }
+            
+            const clearBtn = noResultsDiv.querySelector('.clear-search-btn');
+            if (clearBtn) {
+                clearBtn.addEventListener('click', function() {
+                    searchInput.value = '';
+                    performSearch('');
+                    noResultsDiv.remove();
+                });
+            }
+        }
+    }
+    
+    function updateFilterButtonsForSearch() {
+        const existingSearchFilter = document.querySelector('.filter-btn[data-filter="search"]');
+        if (existingSearchFilter) {
+            existingSearchFilter.remove();
+        }
+        
+        if (searchInput.value.trim()) {
+            const filtersDiv = document.querySelector('.filters');
+            if (filtersDiv) {
+                const searchFilterBtn = document.createElement('button');
+                searchFilterBtn.className = 'filter-btn active';
+                searchFilterBtn.setAttribute('data-filter', 'search');
+                searchFilterBtn.innerHTML = '<i class="fas fa-search"></i> Search Results';
+                
+                filtersDiv.appendChild(searchFilterBtn);
+                
+                searchFilterBtn.addEventListener('click', function() {
+                    searchInput.value = '';
+                    performSearch('');
+                    this.remove();
+                });
+            }
+        }
+    }
+    
+    if (searchInput) {
+        if (searchBtn) {
+            searchBtn.addEventListener('click', function() {
+                performSearch(searchInput.value);
+            });
+        }
+        
+        searchInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                performSearch(this.value);
+            }
+        });
+        
+        searchInput.addEventListener('input', function() {
+            if (this.value.trim() === '') {
+                performSearch('');
+            }
+        });
+    }
+    
+    if (filterButtons.length > 0) {
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const filterValue = this.getAttribute('data-filter');
+                
+                if (filterValue === 'search') return;
+                
+                if (searchInput) {
+                    searchInput.value = '';
+                }
+                
+                const searchFilterBtn = document.querySelector('.filter-btn[data-filter="search"]');
+                if (searchFilterBtn) {
+                    searchFilterBtn.remove();
+                }
+                
+                const noResultsMsg = document.querySelector('.no-results-message');
+                if (noResultsMsg) {
+                    noResultsMsg.remove();
+                }
+                
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                
+                this.classList.add('active');
+                
+                platformCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    
+                    if (filterValue === 'all') {
+                        card.style.display = 'block';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                        }, 50);
+                    } else if (filterValue === 'featured') {
+                        if (card.classList.contains('featured')) {
+                            card.style.display = 'block';
+                            setTimeout(() => {
+                                card.style.opacity = '1';
+                            }, 50);
+                        } else {
+                            card.style.opacity = '0';
+                            setTimeout(() => {
+                                card.style.display = 'none';
+                            }, 300);
+                        }
+                    } else {
+                        if (category && category.includes(filterValue)) {
+                            card.style.display = 'block';
+                            setTimeout(() => {
+                                card.style.opacity = '1';
+                            }, 50);
+                        } else {
+                            card.style.opacity = '0';
+                            setTimeout(() => {
+                                card.style.display = 'none';
+                            }, 300);
+                        }
+                    }
+                });
+            });
+        });
+    }
+    
+    platformCards.forEach(card => {
+        card.addEventListener('mouseenter', function() {
+            this.style.transform = 'translateY(-10px)';
+            this.style.boxShadow = '0 15px 30px rgba(0, 0, 0, 0.3)';
+        });
+        
+        card.addEventListener('mouseleave', function() {
+            this.style.transform = 'translateY(0)';
+            this.style.boxShadow = '0 10px 20px rgba(0, 0, 0, 0.2)';
+        });
+    });
+    
+    const visitButtons = document.querySelectorAll('.visit-btn');
+    visitButtons.forEach(button => {
+        button.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            const ripple = document.createElement('span');
+            const rect = this.getBoundingClientRect();
+            const size = Math.max(rect.width, rect.height);
+            const x = e.clientX - rect.left - size / 2;
+            const y = e.clientY - rect.top - size / 2;
+            
+            ripple.style.width = ripple.style.height = size + 'px';
+            ripple.style.left = x + 'px';
+            ripple.style.top = y + 'px';
+            ripple.classList.add('ripple');
+            
+            this.appendChild(ripple);
+            
+            setTimeout(() => {
+                ripple.remove();
+            }, 600);
+            
+            setTimeout(() => {
+                window.open(this.href, '_blank');
+            }, 300);
+        });
+    });
+    
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.animationPlayState = 'running';
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+    
+    platformCards.forEach(card => {
+        observer.observe(card);
+    });
+    
+    const tips = document.querySelectorAll('.tip');
+    tips.forEach(tip => {
+        tip.addEventListener('mouseenter', function() {
+            this.style.transform = 'translateY(-10px)';
+            this.style.boxShadow = '0 15px 30px rgba(0, 0, 0, 0.2)';
+        });
+        
+        tip.addEventListener('mouseleave', function() {
+            this.style.transform = 'translateY(0)';
+            this.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.1)';
+        });
+    });
+});
+
+
+
+
+
+
+
+
+
+
+
+
+s2.js
+document.addEventListener('DOMContentLoaded', function() {
+    const backToTop = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+            backToTop.classList.add('show');
+        } else {
+            backToTop.classList.remove('show');
+        }
+    });
+    
+    backToTop.addEventListener('click', function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+    
+    const navbar = document.querySelector('.navbar');
+    
+    window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 50) {
+            navbar.style.padding = '5px 0';
+            navbar.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.2)';
+        } else {
+            navbar.style.padding = '10px 0';
+            navbar.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.15)';
+        }
+        
+        updateActiveNavLink();
+    });
+    
+    function updateActiveNavLink() {
+        const sections = document.querySelectorAll('section[id], header[id], div[id]');
+        const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+        
+        let current = '';
+        
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - 100;
+            const sectionHeight = section.clientHeight;
+            if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                current = section.getAttribute('id');
+            }
+        });
+        
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === `#${current}` || 
+                (current === 'home' && link.getAttribute('href') === '#home')) {
+                link.classList.add('active');
+            }
+        });
+    }
+    
+    updateActiveNavLink();
+    
+    const filterLinks = document.querySelectorAll('.filter-nav');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    
+    filterLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const filterValue = this.getAttribute('data-filter');
+            
+            filterButtons.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('data-filter') === filterValue) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            const targetFilterBtn = document.querySelector(`.filter-btn[data-filter="${filterValue}"]`);
+            if (targetFilterBtn) {
+                targetFilterBtn.click();
+            }
+            
+            const platformsSection = document.getElementById('platforms-section');
+            if (platformsSection) {
+                window.scrollTo({
+                    top: platformsSection.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            }
+            
+            const navbarCollapse = document.getElementById('navbarCollapse');
+            if (navbarCollapse.classList.contains('show')) {
+                const bsCollapse = new bootstrap.Collapse(navbarCollapse);
+                bsCollapse.hide();
+            }
+        });
+    });
+    
+    document.querySelectorAll('.navbar-nav .nav-link, .dropdown-item').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            
+            if (href && href.startsWith('#')) {
+                e.preventDefault();
+                
+                if (this.classList.contains('filter-nav')) return;
+                
+                const targetId = href.substring(1);
+                const targetElement = document.getElementById(targetId);
+                
+                if (targetElement) {
+                    if (targetId === 'about') {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                        
+                        document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+                            link.classList.remove('active');
+                        });
+                        this.classList.add('active');
+                        
+                        const navbarCollapse = document.getElementById('navbarCollapse');
+                        if (navbarCollapse.classList.contains('show')) {
+                            const bsCollapse = new bootstrap.Collapse(navbarCollapse);
+                            bsCollapse.hide();
+                        }
+                        return;
+                    }
+                    
+                    const resourceSections = [
+                        'shopping-tips', 
+                        'shipping-guide', 
+                        'safety-tips', 
+                        'discount-codes', 
+                        'sale-calendar', 
+                        'cart'
+                    ];
+                    
+                    resourceSections.forEach(sectionId => {
+                        const section = document.getElementById(sectionId);
+                        if (section) section.style.display = 'none';
+                    });
+                    
+                    targetElement.style.display = 'block';
+                    
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+                        link.classList.remove('active');
+                    });
+                    
+                    const navLink = document.querySelector(`.navbar-nav .nav-link[href="#${targetId}"]`);
+                    if (navLink) {
+                        navLink.classList.add('active');
+                    } else {
+                        const parentDropdown = this.closest('.dropdown-menu');
+                        if (parentDropdown) {
+                            const dropdownToggle = parentDropdown.previousElementSibling;
+                            if (dropdownToggle && dropdownToggle.classList.contains('nav-link')) {
+                                dropdownToggle.classList.add('active');
+                            }
+                        }
+                    }
+                    
+                    const navbarCollapse = document.getElementById('navbarCollapse');
+                    if (navbarCollapse.classList.contains('show')) {
+                        const bsCollapse = new bootstrap.Collapse(navbarCollapse);
+                        bsCollapse.hide();
+                    }
+                }
+            }
+        });
+    });
+    
+    const resourceSections = ['shipping-guide', 'safety-tips', 'discount-codes', 'sale-calendar', 'cart'];
+    resourceSections.forEach(sectionId => {
+        const section = document.getElementById(sectionId);
+        if (section) section.style.display = 'none';
+    });
+    
+    const shoppingTips = document.getElementById('shopping-tips');
+    if (shoppingTips) shoppingTips.style.display = 'block';
+    
+    const cartIcon = document.querySelector('.cart-icon');
+    if (cartIcon) {
+        cartIcon.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            const resourceSections = [
+                'shopping-tips', 
+                'shipping-guide', 
+                'safety-tips', 
+                'discount-codes', 
+                'sale-calendar', 
+                'cart'
+            ];
+            
+            resourceSections.forEach(sectionId => {
+                const section = document.getElementById(sectionId);
+                if (section) section.style.display = 'none';
+            });
+            
+            const cartSection = document.getElementById('cart');
+            if (cartSection) {
+                cartSection.style.display = 'block';
+                window.scrollTo({
+                    top: cartSection.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            }
+            
+            document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+        });
+    }
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
+s3.js
+document.addEventListener('DOMContentLoaded', function() {
+    
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const targetId = this.getAttribute('href');
+            
+            if (targetId === '#') return;
+            
+            e.preventDefault();
+            const targetElement = document.querySelector(targetId);
+            
+            if (targetElement) {
+                const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                const targetPosition = targetElement.offsetTop - navbarHeight - 20;
+                
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: 'smooth'
+                });
+                
+                document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+                    link.classList.remove('active');
+                });
+                this.classList.add('active');
+            }
+        });
+    });
+    
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const formObject = {};
+            formData.forEach((value, key) => {
+                formObject[key] = value;
+            });
+            
+            showFormSuccess();
+            
+            this.reset();
+        });
+    }
+    
+    function showFormSuccess() {
+        const successMessage = document.createElement('div');
+        successMessage.className = 'alert alert-success alert-dismissible fade show';
+        successMessage.innerHTML = `
+            <i class="fas fa-check-circle"></i>
+            <strong>Message Sent!</strong> Thank you for reaching out. I'll get back to you within 24-48 hours.
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        `;
+        
+        successMessage.style.cssText = `
+            position: fixed;
+            top: 100px;
+            right: 20px;
+            z-index: 1000;
+            max-width: 400px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            border: none;
+            background: linear-gradient(135deg, #2ecc71, #27ae60);
+            color: white;
+        `;
+        
+        document.body.appendChild(successMessage);
+        
+        setTimeout(() => {
+            successMessage.classList.remove('show');
+            setTimeout(() => {
+                if (successMessage.parentNode) {
+                    successMessage.parentNode.removeChild(successMessage);
+                }
+            }, 300);
+        }, 5000);
+    }
+    
+    const skillCards = document.querySelectorAll('.skill-card');
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+    };
+    
+    const skillObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, observerOptions);
+    
+    skillCards.forEach(card => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(30px)';
+        card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        skillObserver.observe(card);
+    });
+    
+    const timelineItems = document.querySelectorAll('.timeline-item');
+    const timelineObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateX(0)';
+            }
+        });
+    }, {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+    });
+    
+    timelineItems.forEach((item, index) => {
+        item.style.opacity = '0';
+        item.style.transition = 'opacity 0.6s ease 0.3s, transform 0.6s ease 0.3s';
+        
+        if (index % 2 === 0) {
+            item.style.transform = 'translateX(-50px)';
+        } else {
+            item.style.transform = 'translateX(50px)';
+        }
+        
+        timelineObserver.observe(item);
+    });
+    
+    const profileImage = document.querySelector('.profile-image');
+    if (profileImage) {
+        profileImage.addEventListener('mouseenter', function() {
+            this.style.transform = 'translateY(-10px) scale(1.05)';
+        });
+        
+        profileImage.addEventListener('mouseleave', function() {
+            this.style.transform = 'translateY(0) scale(1)';
+        });
+    }
+    
+    const socialIcons = document.querySelectorAll('.social-icon');
+    socialIcons.forEach(icon => {
+        icon.addEventListener('mouseenter', function() {
+            this.style.transform = 'translateY(-5px) scale(1.1)';
+        });
+        
+        icon.addEventListener('mouseleave', function() {
+            this.style.transform = 'translateY(0) scale(1)';
+        });
+    });
+    
+    const backToTopButton = document.createElement('button');
+    backToTopButton.className = 'back-to-top-btn';
+    backToTopButton.innerHTML = '<i class="fas fa-arrow-up"></i>';
+    backToTopButton.style.cssText = `
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        width: 50px;
+        height: 50px;
+        background: linear-gradient(45deg, #ff8a00, #e52e71);
+        color: white;
+        border: none;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        cursor: pointer;
+        z-index: 99;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    `;
+    
+    document.body.appendChild(backToTopButton);
+    
+    window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+            backToTopButton.style.opacity = '1';
+            backToTopButton.style.visibility = 'visible';
+        } else {
+            backToTopButton.style.opacity = '0';
+            backToTopButton.style.visibility = 'hidden';
+        }
+    });
+    
+    backToTopButton.addEventListener('click', function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+    
+    backToTopButton.addEventListener('mouseenter', function() {
+        this.style.transform = 'scale(1.1)';
+        this.style.boxShadow = '0 8px 20px rgba(0, 0, 0, 0.4)';
+    });
+    
+    backToTopButton.addEventListener('mouseleave', function() {
+        this.style.transform = 'scale(1)';
+        this.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.3)';
+    });
+    
+    const tagline = document.querySelector('.tagline');
+    if (tagline) {
+        const originalText = tagline.textContent;
+        tagline.textContent = '';
+        
+        let i = 0;
+        const typeWriter = () => {
+            if (i < originalText.length) {
+                tagline.textContent += originalText.charAt(i);
+                i++;
+                setTimeout(typeWriter, 50);
+            }
+        };
+        
+        setTimeout(typeWriter, 1000);
+    }
+    
+    const progressBars = document.querySelectorAll('.progress-bar');
+    const progressObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const width = entry.target.style.width;
+                entry.target.style.width = '0%';
+                
+                setTimeout(() => {
+                    entry.target.style.transition = 'width 1.5s ease';
+                    entry.target.style.width = width;
+                }, 300);
+            }
+        });
+    }, {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.5
+    });
+    
+    progressBars.forEach(bar => {
+        progressObserver.observe(bar);
+    });
+});
