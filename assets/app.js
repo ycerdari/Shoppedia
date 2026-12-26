@@ -60,4 +60,4 @@ app.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{const [d,t]=next[b.da
 const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([`BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Shoppedia//EN\r\nBEGIN:VEVENT\r\nUID:${day}@shoppedia\r\nDTSTAMP:${day}T000000Z\r\nDTSTART;VALUE=DATE:${day}\r\nSUMMARY:${t}\r\nEND:VEVENT\r\nEND:VCALENDAR`],{type:'text/calendar'}));a.download='sale.ics';a.click()});
 const gl=()=>{const q=$('#q').value.toLowerCase();$('#g').innerHTML=Object.entries(G).filter(([w,m])=>(w+m).toLowerCase().includes(q)).map(([w,m])=>`<div class="box"><h3>${w}</h3><p>${m}</p></div>`).join('')||'<p>No word found. Try another.</p>'};
 $('#q').oninput=gl;gl()}};
-views[page]();
+views[page]?.();
