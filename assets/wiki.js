@@ -35,3 +35,20 @@ app.querySelector('#n').textContent=r.length+' entries';app.querySelector('#g').
 q.oninput=c.onchange=draw;draw();
 }
 })();
+(()=>{
+// Live Wikipedia background for stores without a hand-written article. Exact titles only, no guessing.
+const W={}, id=new URLSearchParams(location.search).get('s'), h=document.querySelector('#app h1');
+'foodpanda|MetroMart|Puregold|Robinsons Supermarket|Landers Superstore|Goldilocks Bakeshop|Red Ribbon Bakeshop|Jollibee|Shakey\'s Pizza|IHerb|Sephora|The Body Shop|YesStyle|Lookfantastic|Southstar Drug|Rose Pharmacy|DataBlitz|Power Mac Center|Samsung|Xiaomi|Newegg|B&H Photo Video|Wilcon Depot|AllHome|Mandaue Foam|Ace Hardware|IKEA|Muji|Bench (Philippine clothing company)|Penshoppe|The SM Store|Charles & Keith|H&M|Adidas|ASOS (retailer)|Decathlon (company)|Puma (brand)|National Book Store|Fully Booked (bookstore)|AbeBooks|Steam (service)|Booking.com|Agoda|Trip.com|Klook|Lalamove|Carousell|Shein|Temu|Instagram|AliExpress|Nike, Inc.|Uniqlo|Facebook Marketplace'.split('|').forEach(t=>W[t.replace(/ \(.*\)|, Inc\./g,'').toLowerCase().replace(/[^a-z0-9]/g,'')]=t);
+const alias={facebook:'facebookmarketplace',instagramshopping:'instagram',landers:'landerssuperstore',goldilocks:'goldilocksbakeshop',redribbon:'redribbonbakeshop',shakeys:'shakeyspizza',bh:'bhphotovideo',wilcon:'wilcondepot',samsungph:'samsung',xiaomiph:'xiaomi'};
+if(!id||!h||document.querySelector('#app').textContent.includes('Back story'))return;
+const k=id.replace(/[^a-z0-9]/g,''),t=W[alias[k]||k];if(!t)return;
+const url='https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t.replace(/ /g,'_'));
+fetch(url).then(r=>r.ok?r.json():null).then(j=>{if(!j||j.type!=='standard')return;
+const box=document.createElement('div');box.className='box';
+const add=(tag,text)=>{const x=document.createElement(tag);x.textContent=text;box.append(x);return x};
+add('h2','Background from Wikipedia');add('p',j.extract);
+const a=add('a','Read “'+j.title+'” on Wikipedia (text under CC BY-SA)');a.href='https://en.wikipedia.org/wiki/'+encodeURIComponent(j.title.replace(/ /g,'_'));a.target='_blank';a.rel='noopener';
+add('p','Summary of the company or service, not yet checked by Shoppedia. It may not be specific to the Philippines.');
+h.parentNode.insertBefore(box,h.nextElementSibling.nextElementSibling);
+document.querySelectorAll('#app p.box').forEach(p=>{if(p.textContent.startsWith('Background and fact'))p.textContent='Shoppedia fact checks for this store are not written yet.'})}).catch(()=>{});
+})();
