@@ -23,6 +23,7 @@ document.querySelector('.links').insertAdjacentHTML('beforeend',`<a href="about.
 document.querySelector('.logo').innerHTML='<img src="assets/logo.svg" alt="" width="36" height="36" style="margin-right:8px">SHOPPEDIA';
 document.head.insertAdjacentHTML('beforeend','<link rel="icon" href="assets/logo.svg">');
 const boxes=l=>`<div class="grid">${l.map(([t,d])=>`<div class="box"><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>`;
+document.querySelector('.links').insertAdjacentHTML('beforeend',`<a href="encyclopedia.html" ${page==='wiki'?'aria-current="page"':''}>Wiki</a>`);
 if(views[page])views[page]();
 if(page==='index'){
 const grid=app.lastElementChild;

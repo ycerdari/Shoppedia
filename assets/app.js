@@ -29,7 +29,7 @@ let saved=store('suki')||[];
 document.title=s.n+' · Shoppedia';
 app.innerHTML=`<label>Choose a stall<select id="pick">${opts(Object.entries(S).map(([v,x])=>[v,x.n]))}</select></label>${logo(k)}<h1>${s.n}</h1><p>${s.d}</p>
 <div class="grid">${['Payment','Returns','Seller fees'].map(t=>`<div class="box"><span class="tag">${t}</span><p>${t==='Returns'&&s.r?`${s.r} <a href="${s.src}" target="_blank" rel="noopener">Source</a>, checked ${CHECKED_ON}.`:t==='Payment'&&s.p?s.p:'Not checked yet. See the official site.'}</p></div>`).join('')}</div>
-<div class="box"><h2>Before you check out</h2><p>Read reviews with photos. Check the seller’s rating. Keep payment and chat in official channels. Record your unboxing.</p><a href="${s.u}" target="_blank" rel="noopener">Open ${s.n}</a><button class="btn" id="save"></button></div>`;
+<div class="box"><h2>Before you check out</h2><p>Read reviews with photos. Check the seller’s rating. Keep payment and chat in official channels. Record your unboxing.</p><a href="encyclopedia.html?s=${k}">Read the ${s.n} article</a><a href="${s.u}" target="_blank" rel="noopener">Open ${s.n}</a><button class="btn" id="save"></button></div>`;
 $('#pick').value=k;$('#pick').onchange=e=>location.search='s='+e.target.value;
 const label=()=>$('#save').textContent=saved.includes(k)?'★ Suki (tap to remove)':'☆ Save to Suki List';label();
 $('#save').onclick=()=>{saved=saved.includes(k)?saved.filter(x=>x!==k):[...saved,k];store('suki',saved);label()}},
