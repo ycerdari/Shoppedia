@@ -1,3 +1,4 @@
+const CHECKED_ON='26 December 2026';
 const S={
 shopee:{n:'Shopee',u:'https://shopee.ph',d:'General marketplace with shops and independent sellers.',g:['budget','fashion','gadgets','home']},
 lazada:{n:'Lazada',u:'https://www.lazada.com.ph',d:'Marketplace with brand stores.',g:['gadgets','home']},
@@ -6,13 +7,14 @@ zalora:{n:'Zalora',u:'https://www.zalora.com.ph',d:'Fashion and lifestyle store.
 carousell:{n:'Carousell',u:'https://www.carousell.ph',d:'Preloved and second-hand listings.',g:['preloved']},
 facebook:{n:'Facebook Marketplace',u:'https://www.facebook.com/marketplace',d:'Local person-to-person listings.',g:['preloved','home']}};
 const G={Budol:'Being talked or tricked into buying.',COD:'Cash on delivery.',Mine:'Claiming an item first in a live or post.',Preloved:'Second-hand.',RTS:'Return to sender.',OTP:'One-time password. Never share it.',Sabit:'Earning by adding a markup to someone else’s item.'};
+const logo=k=>`<img src="images/${({tiktok:'Tiktok',uniqlo:'UNIQLO',aliexpress:'AliExpress',ebay:'EBay',galleon:'Galleon.ph'})[k]||k[0].toUpperCase()+k.slice(1)}-Logo.${k==='galleon'?'webp':'png'}" alt="" style="height:64px;width:140px;object-fit:contain;background:#fff;padding:6px;align-self:flex-start">`;
 const $=s=>document.querySelector(s),page=document.body.dataset.page;
 const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch{return null}};
 document.documentElement.classList.toggle('night',!!store('night'));
 const navs=[['index','Home'],['stall','Stalls'],['compare','Compare'],['stories','Stories'],['safety','Safety']];
 document.body.insertAdjacentHTML('afterbegin',`<nav class="nav" aria-label="Main"><a class="logo" href="index.html">SHOPPEDIA</a><div class="links">${navs.map(([f,t])=>`<a href="${f}.html" ${f===page?'aria-current="page"':''}>${t}</a>`).join('')}</div><button id="night">Night market</button></nav>`);
 $('#night').onclick=()=>store('night',document.documentElement.classList.toggle('night'));
-const card=(k)=>`<a class="box" href="stall.html?s=${k}"><h3>${S[k].n}</h3><p>${S[k].d}</p><b>Visit stall →</b></a>`;
+const card=(k)=>`<a class="box" href="stall.html?s=${k}">${logo(k)}<h3>${S[k].n}</h3><p>${S[k].d}</p><b>Visit stall →</b></a>`;
 const opts=l=>l.map(([v,t])=>`<option value="${v}">${t}</option>`).join('');
 const app=$('#app');
 const views={
@@ -25,8 +27,8 @@ stall(){
 const q=new URLSearchParams(location.search).get('s'),k=Object.hasOwn(S,q)?q:'shopee',s=S[k];
 let saved=store('suki')||[];
 document.title=s.n+' · Shoppedia';
-app.innerHTML=`<label>Choose a stall<select id="pick">${opts(Object.entries(S).map(([v,x])=>[v,x.n]))}</select></label><h1>${s.n}</h1><p>${s.d}</p>
-<div class="grid">${['Payment','Returns','Seller fees'].map(t=>`<div class="box"><span class="tag">${t}</span><p>Not checked yet. See the official site.</p></div>`).join('')}</div>
+app.innerHTML=`<label>Choose a stall<select id="pick">${opts(Object.entries(S).map(([v,x])=>[v,x.n]))}</select></label>${logo(k)}<h1>${s.n}</h1><p>${s.d}</p>
+<div class="grid">${['Payment','Returns','Seller fees'].map(t=>`<div class="box"><span class="tag">${t}</span><p>${t==='Returns'&&s.r?`${s.r} <a href="${s.src}" target="_blank" rel="noopener">Source</a>, checked ${CHECKED_ON}.`:t==='Payment'&&s.p?s.p:'Not checked yet. See the official site.'}</p></div>`).join('')}</div>
 <div class="box"><h2>Before you check out</h2><p>Read reviews with photos. Check the seller’s rating. Keep payment and chat in official channels. Record your unboxing.</p><a href="${s.u}" target="_blank" rel="noopener">Open ${s.n}</a><button class="btn" id="save"></button></div>`;
 $('#pick').value=k;$('#pick').onchange=e=>location.search='s='+e.target.value;
 const label=()=>$('#save').textContent=saved.includes(k)?'★ Suki (tap to remove)':'☆ Save to Suki List';label();
@@ -36,7 +38,7 @@ app.innerHTML=`<h1>Resibo compare</h1><p>Pick up to three stalls.</p><div class=
 <h2>True Price</h2><div class="grid">${[['price','Item price',499],['ship','Shipping',60],['off','Vouchers and coins',50]].map(([i,t,v])=>`<label>${t} (₱)<input type="number" min="0" id="${i}" value="${v}"></label>`).join('')}</div><span class="tag" id="total" aria-live="polite"></span>`;
 const boxes=[...app.querySelectorAll('[type=checkbox]')];
 const draw=()=>{const on=boxes.filter(b=>b.checked);boxes.forEach(b=>b.disabled=!b.checked&&on.length>=3);
-$('#r').innerHTML=on.map(b=>{const s=S[b.value];return`<div class="receipt"><h3>${s.n}</h3><div>${s.d}</div><div>Returns: not checked yet</div><div>Fees: not checked yet</div><div><a style="color:#1238B8" href="${s.u}" target="_blank" rel="noopener">Official site</a></div></div>`}).join('')};
+$('#r').innerHTML=on.map(b=>{const s=S[b.value];return`<div class="receipt">${logo(b.value)}<h3>${s.n}</h3><div>${s.d}</div><div>Returns: ${s.r||'not checked yet'}</div><div>Fees: not checked yet</div><div><a style="color:#1238B8" href="${s.u}" target="_blank" rel="noopener">Official site</a></div></div>`}).join('')};
 const sum=()=>$('#total').textContent='You really pay ₱'+Math.max(0,+$('#price').value+ +$('#ship').value-$('#off').value).toLocaleString('en-PH');
 boxes.forEach(b=>b.onchange=draw);['price','ship','off'].forEach(i=>$('#'+i).oninput=sum);draw();sum()},
 safety(){

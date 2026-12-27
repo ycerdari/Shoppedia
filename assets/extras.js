@@ -10,6 +10,12 @@ add('nike','Nike','https://www.nike.com/ph','Brand store for shoes and sportswea
 add('uniqlo','UNIQLO','https://www.uniqlo.com/ph','Brand store for everyday clothing.',['fashion']);
 add('galleon','Galleon','https://www.galleon.ph','Ordering of overseas products to the Philippines.',['gadgets','home']);
 add('ebay','eBay','https://www.ebay.com','Auctions and collectibles.',['preloved','gadgets']);
+const CHECKED='26 December 2026';
+const fact=(k,r,days,src,p)=>Object.assign(S[k],{r,days,src,p});
+fact('shopee','Shopee Mall: 15 days. Other sellers: 7 days, from delivery.',{Mall:15,'Other seller':7},'https://help.shopee.ph/4/article/81231-%5BReturn-Refund%5D-How-do-I-raise-a-return%2Frefund-request');
+fact('tiktok','Mall: 15 days. Other products: 6 days, after marked Delivered.',{Mall:15,'Other seller':6},'https://seller-ph.tiktok.com/university/essay?knowledge_id=8923220741244673&default_language=en');
+fact('zalora','30 days from receipt, with conditions.',{'Returnable item':30},'https://zaloraphilippinesprod.freshdesk.com/support/solutions/articles/77000373270-how-to-return-and-exchange-on-zalora','No cash on delivery for orders charged international handling fees.');
+fact('lazada','LazMall: 30 days (older page). Other sellers: check your order.',{LazMall:30},'https://www.lazada.com.ph/wow/i/ph/LandingPage/lazmall?hybrid=1');
 const featured=['shopee','lazada','amazon'],abroad=['amazon','shein','temu','aliexpress','etsy','galleon','ebay'],brand=['nike','uniqlo'];
 const F={All:()=>true,Featured:k=>featured.includes(k),'PH storefronts':k=>!abroad.includes(k),'From abroad':k=>abroad.includes(k),'Brand stores':k=>brand.includes(k)};
 const app=document.querySelector('#app'),page=document.body.dataset.page;
@@ -38,4 +44,35 @@ app.innerHTML=`<h1>About Shoppedia</h1>`+boxes([['Our mission','Help Filipino sh
 <p><a href="https://www.facebook.com/cyril.walter.momoadelante.custodio/">Facebook</a> · <a href="https://www.youtube.com/@mowww-p1s">YouTube</a> · <a href="https://x.com/Bioberm0">X</a></p>`;
 document.querySelector('#c').onsubmit=e=>{e.preventDefault();location.href=`mailto:${mail}?subject=${encodeURIComponent('Shoppedia message from '+n.value)}&body=${encodeURIComponent(m.value)}`};
 }
+if(page==='safety'){
+const have=Object.keys(S).filter(k=>S[k].days);
+app.insertAdjacentHTML('beforeend',`<div class="box"><h2>Return deadline</h2><label>Stall<select id="ds">${have.map(k=>`<option value="${k}">${S[k].n}</option>`).join('')}</select></label><label>Seller type<select id="dt"></select></label><label>Date delivered<input type="date" id="dd"></label><p id="dr" aria-live="polite"></p></div>
+<form class="box" id="lf"><h2>Sumbong letter</h2><label>Seller or shop<input id="ls" required></label><label>Order number<input id="lo" required></label><label>What went wrong<textarea id="lw" rows="3" required></textarea></label><label>What you want<select id="lr"><option>a full refund</option><option>a replacement</option><option>a repair</option></select></label><button class="btn">Write my letter</button><label>Your draft<textarea id="out2" rows="9"></textarea></label><p>Check the draft, attach your proof and send it yourself.</p></form>`);
+const g=i=>document.getElementById(i);
+const calc=()=>{const s=S[g('ds').value],d=g('dd').value;if(!d){g('dr').textContent='Pick the delivery date.';return}const x=new Date(d+'T00:00');x.setDate(x.getDate()+s.days[g('dt').value]);g('dr').textContent=`File before ${x.toLocaleDateString('en-PH',{dateStyle:'long'})}. File early: the exact cut-off in your app is what counts.`};
+const types=()=>{g('dt').innerHTML=Object.keys(S[g('ds').value].days).map(t=>`<option>${t}</option>`).join('');calc()};
+g('ds').onchange=types;g('dt').onchange=g('dd').onchange=calc;types();
+g('lf').onsubmit=ev=>{ev.preventDefault();g('out2').value=`To ${g('ls').value},\n\nI am writing about order ${g('lo').value}.\n\nProblem: ${g('lw').value}\n\nI am asking for ${g('lr').value}. I have kept my receipt, chats and photos.\n\nPlease reply within a few days.\n\nThank you.`};
+}
+if(page==='stories'){
+app.insertAdjacentHTML('beforeend','<h2>Regalo and budget ideas</h2>'+boxes([['Small budget','Snacks to share, a planner, socks, a potted plant.'],['Mid budget','A tumbler, a tote from a local maker, a phone stand.'],['Payday treat','Wireless earbuds, a desk lamp, a kitchen tool you will really use.']]));
+}
+if(page==='safety'){
+const done=store('proof')||[];
+app.insertAdjacentHTML('beforeend','<div class="box" id="pf"><h2>Proof checklist</h2>'+['Order number','Receipt or payment record','Screenshot of the listing','Chat with the seller','Photos of the item and parcel','Unboxing video'].map((t,i)=>`<label class="chk"><input type="checkbox" value="${i}" ${done.includes(i)?'checked':''}>${t}</label>`).join('')+'</div>');
+document.querySelector('#pf').onchange=()=>store('proof',[...document.querySelectorAll('#pf :checked')].map(x=>+x.value));
+}
+if(page==='stories'){
+app.insertAdjacentHTML('beforeend','<h2>Reader tips</h2><div class="grid" id="tips"></div><form class="box" id="tf"><label>Your tip<textarea id="tx" rows="3" required></textarea></label><button class="btn">Send for review by email</button><p>Tips appear only after we review them.</p></form>');
+const list=window.TIPS||[],g=document.querySelector('#tips');
+list.forEach(t=>{const d=document.createElement('div');d.className='box';d.textContent=`${t.tip} (${t.name})`;g.append(d)});
+if(!list.length)g.textContent='No tips published yet.';
+document.querySelector('#tf').onsubmit=e=>{e.preventDefault();location.href='mailto:cyrilwaltermomocustodio01@gmail.com?subject=Shoppedia%20tip&body='+encodeURIComponent(document.querySelector('#tx').value)};
+}
+const TL={Home:'Bahay',Stalls:'Tindahan',Compare:'Ikumpara',Stories:'Kwento',Safety:'Ingat',About:'Tungkol','Saan ka bibili today?':'Saan ka bibili ngayon?','Smart shopping tips':'Tips sa pamimili','Coming up':'Paparating','The stalls':'Mga tindahan'};
+const tl=!!store('tl');
+document.querySelector('.nav').insertAdjacentHTML('beforeend',`<button id="lang">${tl?'English':'Taglish'}</button>`);
+document.querySelector('#lang').onclick=()=>{store('tl',!tl);location.reload()};
+if(tl)document.querySelectorAll('.links a,h1,h2').forEach(x=>{if(TL[x.textContent])x.textContent=TL[x.textContent]});
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js');
 })();
