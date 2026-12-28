@@ -1,0 +1,20 @@
+// Hand-written entries, researched December 2026. Format: [founded, founder, story, source]
+window.ARTICLES=Object.fromEntries(Object.entries({
+'blk-cosmetics':['2017','Anne Curtis and Jacqe Yuengtian-Gutierrez',['Anne Curtis launched blk as a makeup line built on simple, everyday beauty.','It was sold early on through Watsons, SM, Zalora and online, and opened its first boutique at TriNoma in 2018.'],'https://www.rappler.com/?p=198886'],
+colourette:['2015','Nina Dizon',['Dizon set out to make makeup for Filipinos by Filipinos.','The brand grew into department stores and convenience stores.'],'https://philstar.com/lifestyle/2024/06/27/2366019/colourette-achieves-new-milestone-empowering-filipinos-through-beauty'],
+'human-nature':['November 2008','Anna Meloto-Wilk, Dylan Wilk and Camille Meloto',['Human Nature began as a social enterprise selling natural personal care products.','Its stated values are pro-Philippines, pro-poor and pro-environment.'],'https://humanheartnature.com/buy/our-story'],
+'happy-skin':['2013','Rissa Mananquil-Trillo',['Happy Skin was established as a homegrown makeup brand when imported brands dominated the market.'],'https://blog.ninjavan.co/en-ph/?p=9398'],
+'sunnies-studios':['2013','',['It began as a sunglasses line, then added prescription eyewear in 2016, makeup and cafés.'],'https://en.wikipedia.org/wiki/Sunnies_Studios'],
+'sunnies-face':['','',['Sunnies Face is the makeup venture of the Sunnies Studios lifestyle brand.'],'https://en.wikipedia.org/wiki/Sunnies_Studios'],
+'the-generics-pharmacy':['2001 (first pharmacy)','Benjamin Liuson',['Its roots go back to a medicine importer established in 1949.','It grew through franchising into a very large drugstore chain focused on affordable generics. Robinsons Retail holds a majority stake.'],'https://en.wikipedia.org/wiki/The_Generics_Pharmacy'],
+'rose-pharmacy':['1952, Cebu City','The Lim family',['It grew from one neighbourhood pharmacy into a large chain in the Visayas and Mindanao.','It opened its 500th store in November 2026.'],'https://www.sunstar.com.ph/cebu/rose-pharmacy-marks-500th-store-milestone-reinforcing-leadership-in-the-visayas-and-mindanao-drugstore-market'],
+'robinsons-supermarket':['','',['Robinsons Supermarket is a grocery format of Robinsons Retail, which also runs the premium The Marketplace and No Brand formats.'],'https://www.robinsonsretailholdings.com.ph/?p=7150'],
+octagon:['1982','',['A computer retailer headquartered in Ermita, Manila, that expanded to branches across the country.'],'https://en.wikipedia.org/wiki/Octagon_Computer_Superstore'],
+'power-mac-center':['August 1994','',['It started as a five-person company betting on Apple, with its first store at SM Megamall.','It became a leading Apple reseller in the Philippines.'],'https://www.sunstar.com.ph/cebu/lifestyle/at-25-power-mac-center-spotlights-ph-culture'],
+'national-book-store':['1942, Manila','Socorro Cancio-Ramos and José Ramos',['It started as a small shop in Escolta and moved to Rizal Avenue after World War II.','It grew into one of the country’s largest bookstore chains.'],'https://cebudailynews.inquirer.net/796071/national-book-store-cofounder-socorro-cancio-ramos-dies-at-103'],
+goldilocks:['1966','',['A family bakeshop started by sisters that became a household name for celebration cakes.'],'https://thesmartlocal.ph/?p=8639'],
+puregold:['8 September 1998','Lucio and Susan Co',['The first branch opened in December 1998 on Shaw Boulevard, Mandaluyong.'],'https://en.wikipedia.org/wiki/Puregold'],
+wilcon:['1977','William Belo',['It began as a 60 square metre hardware store on Quezon Avenue.','The bigger depot format started in 2003.'],'https://business.inquirer.net/?p=223980'],
+jollibee:['1975','',['Jollibee started as an ice cream parlour before becoming a fast food chain.'],'https://thesmartlocal.ph/?p=8639'],
+bench:['1987','',['Bench at first sold only men’s clothing.'],'https://thesmartlocal.ph/?p=8639']
+}).map(([k,[f,w,story,src]])=>[k,{info:[f&&['Founded',f],w&&['Founder',w]].filter(Boolean),story,checks:[],src}]));

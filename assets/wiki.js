@@ -16,6 +16,7 @@ tiktok:{info:[['Owner','TikTok (ByteDance)'],['Format','Shopping inside videos a
 amazon:{info:[['Founded','1994, United States'],['Founder','Jeff Bezos']],story:['Amazon started as an online bookseller before selling almost everything.'],checks:[['Every listing ships to the Philippines.','False. Check each item.']],src:WP+'Amazon_(company)'},
 ebay:{info:[['Founded','1995, United States'],['Founder','Pierre Omidyar']],story:['eBay began as an online auction site and became a major place for collectibles.'],checks:[['Everything on eBay is an auction.','False. Many items have a fixed price.']],src:WP+'EBay'},
 etsy:{info:[['Founded','2005, Brooklyn']],story:['Etsy grew around handmade goods, vintage finds and craft supplies.'],checks:[['Everything on Etsy is handmade by the seller.','False. It also allows vintage items and supplies.']],src:WP+'Etsy'}};
+Object.assign(A,window.ARTICLES);
 const all=[...Object.entries(S).map(([k,s])=>({id:k,n:s.n,u:s.u,c:'Marketplace',o:'',d:s.d})),...window.STORES.map(([n,d,c,o])=>({id:n.toLowerCase().replace(/[^a-z0-9]+/g,'-'),n,u:'https://'+d,c,o}))];
 const app=document.querySelector('#app');
 // Store logos: the 16 platforms use images/, the others show their website's own icon, with initials as fallback.
@@ -28,7 +29,7 @@ if(e){
 const a=A[e.id];document.title=e.n+' · Shoppedia';
 app.innerHTML=`<p><a href="encyclopedia.html">← All entries</a></p>${icon(e)}<h1>${e.n}</h1><p>${e.d||`${e.n} is listed under ${e.c.toLowerCase()} (${e.o}).`}</p>
 <div class="box">${[['Category',e.c],...(a?.info||[])].map(([k,v])=>`<p><b>${k}:</b> ${v}</p>`).join('')}<a href="${e.u}" target="_blank" rel="noopener">Website</a></div>
-${a?list('Back story',a.story)+list('Fact check',a.checks.map(([c,v])=>`<b>“${c}”</b> ${v}`))+`<p><a href="${a.src}" target="_blank" rel="noopener">Source and further reading</a></p>`:'<p class="box">Background and fact checks for this store are not written yet.</p>'}
+${a?list('Back story',a.story)+(a.checks.length?list('Fact check',a.checks.map(([c,v])=>`<b>“${c}”</b> ${v}`)):'')+`<p><a href="${a.src}" target="_blank" rel="noopener">Source and further reading</a></p>`:'<p class="box">Background and fact checks for this store are not written yet.</p>'}
 ${list('How to shop here',TIPS[e.c]||other)}
 ${list('Know before you pay',['Check the web address carefully.','Never share an OTP.','Keep your receipt and screenshots.',S[e.id]?.r||'Read this store’s own return policy.'])}`;
 }else{
