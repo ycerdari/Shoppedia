@@ -36,3 +36,4 @@ body[data-page=index] #app section>p{margin-top:20px}
 #tools,.wrap section.box[id]{scroll-margin-top:90px}form.grid{align-items:end}
 @media(max-width:600px){#bot{bottom:calc(64px + env(safe-area-inset-bottom))}.links{overflow-x:auto;justify-content:flex-start!important;gap:18px;padding-left:14px;padding-right:14px}.links a{white-space:nowrap;flex:0 0 auto}}
 .season{text-align:center;font-weight:700;padding:8px 16px}.big{font:22px/1.4 Bungee,sans-serif}
+.skip{position:absolute;left:-999px;background:#FFD81F;color:#14120F;padding:12px;z-index:20}.skip:focus{left:8px;top:8px}

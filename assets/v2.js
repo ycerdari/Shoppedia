@@ -8,6 +8,10 @@ const WORDS={Marketplace:'anything everything online shop phone case home gadget
 const EXTRA={fashion:'clothes damit shoes dress bag',budget:'cheap mura sulit',gadgets:'phone gadget laptop',home:'home kitchen furniture',preloved:'preloved secondhand used ukay'};
 const hay=k=>{const s=S[k];return[s.n,s.d,s.c,s.c==='Marketplace'?'':WORDS[s.c],...(s.g||[]).map(g=>g+' '+EXTRA[g])].join(' ').toLowerCase()};
 const find=q=>{const w=q.toLowerCase().split(/\W+/).filter(x=>x.length>1&&!['the','for','and','want','need','buy','ang','na','ng','sa','gusto','ko'].includes(x));if(!w.length)return Object.keys(S);
+const FIL={sapatos:'shoes',gamit:'home',pagkain:'food',gamot:'medicine',damit:'clothes',libro:'book',laruan:'toy',bigas:'rice',pampaganda:'makeup',selpon:'phone',cellphone:'phone',kompyuter:'computer',regalo:'gift',gulay:'grocery',mura:'cheap'};
+const vocab=[...new Set(Object.keys(S).flatMap(k=>hay(k).split(/\W+/)).filter(x=>x.length>2))];
+const near=(a,b)=>{if(Math.abs(a.length-b.length)>1)return false;let i=0;while(i<a.length&&a[i]===b[i])i++;return a.slice(i+1)===b.slice(i+1)||a.slice(i)===b.slice(i+1)||a.slice(i+1)===b.slice(i)||(a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2))};
+w.forEach((x,i)=>{x=FIL[x]||x;if(x.length>3&&!vocab.some(v=>v.startsWith(x.replace(/s$/,''))))x=vocab.find(v=>near(x,v))||x;w[i]=x});
 return Object.keys(S).map(k=>[k,w.filter(x=>new RegExp('\\b'+x.replace(/s$/,'')).test(hay(k))).length]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]).map(x=>x[0])};
 const card=k=>`<a class="box" href="stall.html?s=${k}">${logo(k)}<h3>${S[k].n}</h3><p>${S[k].c}</p><b>Visit stall →</b></a>`;
 const boxes=l=>`<div class="grid">${l.map(([t,d])=>`<div class="box"><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>`;
