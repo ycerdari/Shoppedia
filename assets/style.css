@@ -35,3 +35,4 @@ body[data-page=index] #app section>p{margin-top:20px}
 #bot{position:fixed;right:16px;bottom:16px;z-index:8;display:flex;flex-direction:column;align-items:flex-end;gap:10px}#bp{width:min(340px,calc(100vw - 32px))}#bp[hidden]{display:none}#bm{height:min(300px,40vh);overflow:auto;display:flex;flex-direction:column;gap:8px}.she,.me{padding:8px 12px;border:2px solid #14120F;background:#FFF6C9;color:#14120F;border-radius:10px}.me{align-self:flex-end;background:#fff}.she a{display:block;color:#1238B8}#bf2{display:flex;gap:6px}
 #tools,.wrap section.box[id]{scroll-margin-top:90px}form.grid{align-items:end}
 @media(max-width:600px){#bot{bottom:calc(64px + env(safe-area-inset-bottom))}.links{overflow-x:auto;justify-content:flex-start!important;gap:18px;padding-left:14px;padding-right:14px}.links a{white-space:nowrap;flex:0 0 auto}}
+.season{text-align:center;font-weight:700;padding:8px 16px}.big{font:22px/1.4 Bungee,sans-serif}
