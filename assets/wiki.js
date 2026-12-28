@@ -17,7 +17,7 @@ amazon:{info:[['Founded','1994, United States'],['Founder','Jeff Bezos']],story:
 ebay:{info:[['Founded','1995, United States'],['Founder','Pierre Omidyar']],story:['eBay began as an online auction site and became a major place for collectibles.'],checks:[['Everything on eBay is an auction.','False. Many items have a fixed price.']],src:WP+'EBay'},
 etsy:{info:[['Founded','2005, Brooklyn']],story:['Etsy grew around handmade goods, vintage finds and craft supplies.'],checks:[['Everything on Etsy is handmade by the seller.','False. It also allows vintage items and supplies.']],src:WP+'Etsy'}};
 Object.assign(A,window.ARTICLES);
-const all=[...Object.entries(S).map(([k,s])=>({id:k,n:s.n,u:s.u,c:'Marketplace',o:'',d:s.d})),...window.STORES.map(([n,d,c,o])=>({id:n.toLowerCase().replace(/[^a-z0-9]+/g,'-'),n,u:'https://'+d,c,o}))];
+const all=[...Object.entries(S).map(([k,s])=>({id:k,n:s.n,u:s.u,c:s.c||'Marketplace',o:'',d:s.d})),...window.STORES.filter(x=>!S[x[0].toLowerCase().replace(/[^a-z0-9]+/g,'-')]).map(([n,d,c,o])=>({id:n.toLowerCase().replace(/[^a-z0-9]+/g,'-'),n,u:'https://'+d,c,o}))];
 const app=document.querySelector('#app');
 // Store logos: the 16 platforms use images/, the others show their website's own icon, with initials as fallback.
 const host=u=>new URL(u).hostname;

@@ -71,7 +71,7 @@ if(!list.length)g.textContent='No tips published yet.';
 document.querySelector('#tf').onsubmit=e=>{e.preventDefault();location.href='mailto:cyrilwaltermomocustodio01@gmail.com?subject=Shoppedia%20tip&body='+encodeURIComponent(document.querySelector('#tx').value)};
 }
 const TL={Home:'Bahay',Stalls:'Tindahan',Compare:'Ikumpara',Stories:'Kwento',Safety:'Ingat',About:'Tungkol','Saan ka bibili today?':'Saan ka bibili ngayon?','Smart shopping tips':'Tips sa pamimili','Coming up':'Paparating','The stalls':'Mga tindahan'};
-const tl=!!store('tl');
+window.TL=TL;const tl=!!store('tl');
 document.querySelector('.nav').insertAdjacentHTML('beforeend',`<button id="lang">${tl?'English':'Taglish'}</button>`);
 document.querySelector('#lang').onclick=()=>{store('tl',!tl);location.reload()};
 if(tl)document.querySelectorAll('.links a,h1,h2').forEach(x=>{if(TL[x.textContent])x.textContent=TL[x.textContent]});
