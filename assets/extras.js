@@ -24,6 +24,8 @@ document.querySelector('.logo').innerHTML='<img src="assets/logo.svg" alt="" wid
 document.head.insertAdjacentHTML('beforeend','<link rel="icon" href="assets/logo.svg">');
 const boxes=l=>`<div class="grid">${l.map(([t,d])=>`<div class="box"><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>`;
 document.querySelector('.links').insertAdjacentHTML('beforeend',`<a href="encyclopedia.html" ${page==='wiki'?'aria-current="page"':''}>Wiki</a>`);
+document.querySelector('.links').insertAdjacentHTML('beforeend',`<a href="play.html" ${page==='play'?'aria-current="page"':''}>Laro</a>`);
+if(page==='safety'){const b=store('badges')||[];if(!b.includes('ingat'))store('badges',[...b,'ingat'])}
 if(views[page])views[page]();
 if(page==='index'){
 const grid=app.lastElementChild;

@@ -31,3 +31,4 @@ body[data-page=index] #app section p>a[href]:hover{transform:rotate(1deg) transl
 body[data-page=index] #app section>p{margin-top:20px}
 .social{display:flex;gap:18px;margin-top:8px}.social a{width:58px;height:58px;display:grid;place-items:center;background:#fff;border:3px solid #14120F;border-radius:50%;transition:transform .15s}.social a:hover{transform:translateY(-4px)}.social img{width:28px;height:28px}
 @media(prefers-reduced-motion:reduce){#app a{transition:none}}
+.locked{background:#ddd;color:#555}#game form{display:flex;flex-direction:column;gap:10px}#game .btn{align-self:flex-start}
