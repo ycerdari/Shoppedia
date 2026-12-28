@@ -36,7 +36,7 @@ form('#pf',d=>{store('parcel',[...load('parcel',[]),{...d,step:0}]);parcel()});
 const IDEAS={Parent:[['Slippers','Herbal soap set','Mug'],['Electric kettle','Comfort pillow','Grocery basket'],['Air fryer','Massager','Good shoes']],Friend:[['Keychain','Notebook','Snack box'],['Tumbler','Tote bag','Book'],['Earbuds','Speaker','Sneakers']],Partner:[['Handwritten card','Photo print','Favorite snacks'],['Perfume','Matching shirts','Desk lamp'],['Watch','Headphones','Weekend trip']],Kid:[['Coloring set','Stickers','Storybook'],['Building blocks','Board game','School bag'],['Bicycle','Learning tablet','Big toy set']],Officemate:[['Pen set','Coffee sachets','Small plant'],['Insulated cup','Desk organizer','Gift pack'],['Wireless mouse','Coffee press','Backpack']]};
 const pick=n=>[...$(`[data-set=${n}]`).children].findIndex(b=>b.getAttribute('aria-pressed')==='true');
 const text=n=>$(`[data-set=${n}]`).children[pick(n)].textContent;
-const gift=()=>{$('#gi').innerHTML=`<p>${esc(text('why'))} ideas for your ${text('who').toLowerCase()}. Check actual prices at the stall.</p><div class="chips">${IDEAS[text('who')][pick('cost')].map(x=>`<a class="chip" href="stall.html?q=${encodeURIComponent(x)}">${x} →</a>`).join('')}</div>`};
+const gift=()=>{$('#gi').innerHTML=`<p>${esc(text('why'))} ideas for your ${text('who').toLowerCase()}. Check actual prices at the stall.</p><div class="chips">${IDEAS[text('who')][pick('cost')].map(x=>`<span class="tag">${x}</span>`).join('')}</div><p><a href="stall.html?q=gift">Find stalls that sell gifts →</a></p>`};
 app.querySelectorAll('[data-set] .chip').forEach(b=>b.onclick=()=>{[...b.parentNode.children].forEach(x=>x.setAttribute('aria-pressed',x===b));gift()});
 budget();wish();parcel();gift();
 })();
