@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Save summaries · Shoppedia</title><link rel="stylesheet" href="assets/style.css"></head><body><main class="wrap"><h1>Save Wikipedia summaries</h1><p>Owner tool. Run it before publishing, then move the downloaded summaries.js into the assets folder.</p><button class="btn" id="go">Fetch and download</button><pre id="log" style="white-space:pre-wrap" aria-live="polite"></pre></main>
+<script src="assets/stores.js"></script><script src="assets/articles.js"></script><script src="assets/wiki-titles.js"></script><script>
+document.querySelector('#go').onclick=async()=>{const log=document.querySelector('#log'),out={},bad=[],titles=Object.values(window.WIKI.W);log.textContent='Working...';
+for(const t of titles){try{const j=await(await fetch('https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&origin=*&titles='+encodeURIComponent(t))).json();const p=Object.values(j.query.pages)[0];
+if(p.extract&&!/may (also )?refer to/.test(p.extract.slice(0,200)))out[t]={title:p.title,extract:p.extract.slice(0,6000)};else bad.push(t)}catch{bad.push(t)}}
+log.textContent=`Saved ${Object.keys(out).length} of ${titles.length}.\nCheck each title matches the right company:\n${Object.entries(out).map(([k,v])=>k+' -> '+v.title).join('\n')}\n\nNot found:\n${bad.join('\n')||'none'}`;
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['window.SUMMARIES='+JSON.stringify(out)+';'],{type:'text/javascript'}));a.download='summaries.js';a.click()};
+</script></body></html>

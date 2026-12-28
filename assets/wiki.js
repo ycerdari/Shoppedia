@@ -42,13 +42,13 @@ q.oninput=c.onchange=draw;draw();
 })();
 (()=>{
 // Live Wikipedia background for stores without a hand-written article. Exact titles only, no guessing.
-const W={}, id=new URLSearchParams(location.search).get('s'), h=document.querySelector('#app h1');
-'foodpanda|MetroMart|Puregold|Robinsons Supermarket|Landers Superstore|Goldilocks Bakeshop|Red Ribbon Bakeshop|Jollibee|Shakey\'s Pizza|IHerb|Sephora|The Body Shop|YesStyle|Lookfantastic|Southstar Drug|Rose Pharmacy|DataBlitz|Power Mac Center|Samsung|Xiaomi|Newegg|B&H Photo Video|Wilcon Depot|AllHome|Mandaue Foam|Ace Hardware|IKEA|Muji|Bench (Philippine clothing company)|Penshoppe|The SM Store|Charles & Keith|H&M|Adidas|ASOS (retailer)|Decathlon (company)|Puma (brand)|National Book Store|Fully Booked (bookstore)|AbeBooks|Steam (service)|Booking.com|Agoda|Trip.com|Klook|Lalamove|Carousell|Shein|Temu|Instagram|AliExpress|Nike, Inc.|Uniqlo|Facebook Marketplace'.split('|').forEach(t=>W[t.replace(/ \(.*\)|, Inc\./g,'').toLowerCase().replace(/[^a-z0-9]/g,'')]=t);
-const alias={facebook:'facebookmarketplace',instagramshopping:'instagram',landers:'landerssuperstore',goldilocks:'goldilocksbakeshop',redribbon:'redribbonbakeshop',shakeys:'shakeyspizza',bh:'bhphotovideo',wilcon:'wilcondepot',samsungph:'samsung',xiaomiph:'xiaomi'};
+const id=new URLSearchParams(location.search).get('s'), h=document.querySelector('#app h1');
+const {W,alias}=window.WIKI;
 if(!id||!h||document.querySelector('#app').textContent.includes('Back story'))return;
 const k=id.replace(/[^a-z0-9]/g,''),t=W[alias[k]||k];if(!t)return;
 const url='https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&origin=*&titles='+encodeURIComponent(t);
-fetch(url).then(r=>r.ok?r.json():null).then(j=>{const pg=j&&Object.values(j.query.pages)[0];if(!pg?.extract)return;
+const saved=window.SUMMARIES?.[t];
+(saved?Promise.resolve({query:{pages:{a:saved}}}):fetch(url).then(r=>r.ok?r.json():null)).then(j=>{const pg=j&&Object.values(j.query.pages)[0];if(!pg?.extract)return;
 const box=document.createElement('div');box.className='box';
 const add=(tag,text)=>{const x=document.createElement(tag);x.textContent=text;box.append(x);return x};
 const cut=(text,max)=>text.length>max?text.slice(0,text.lastIndexOf('. ',max)+1):text;

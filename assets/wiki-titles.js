@@ -1,0 +1,5 @@
+// Exact Wikipedia titles used for background summaries.
+(()=>{const W={};
+'foodpanda|MetroMart|Puregold|Robinsons Supermarket|Landers Superstore|Goldilocks Bakeshop|Red Ribbon Bakeshop|Jollibee|Shakey\'s Pizza|IHerb|Sephora|The Body Shop|YesStyle|Lookfantastic|Southstar Drug|Rose Pharmacy|DataBlitz|Power Mac Center|Samsung|Xiaomi|Newegg|B&H Photo Video|Wilcon Depot|AllHome|Mandaue Foam|Ace Hardware|IKEA|Muji|Bench (Philippine clothing company)|Penshoppe|The SM Store|Charles & Keith|H&M|Adidas|ASOS (retailer)|Decathlon (company)|Puma (brand)|National Book Store|Fully Booked (bookstore)|AbeBooks|Steam (service)|Booking.com|Agoda|Trip.com|Klook|Lalamove|Carousell|Shein|Temu|Instagram|AliExpress|Nike, Inc.|Uniqlo|Facebook Marketplace'.split('|').forEach(t=>W[t.replace(/ \(.*\)|, Inc\./g,'').toLowerCase().replace(/[^a-z0-9]/g,'')]=t);
+const alias={facebook:'facebookmarketplace',instagramshopping:'instagram',landers:'landerssuperstore',goldilocks:'goldilocksbakeshop',redribbon:'redribbonbakeshop',shakeys:'shakeyspizza',bh:'bhphotovideo',wilcon:'wilcondepot',samsungph:'samsung',xiaomiph:'xiaomi'};
+window.WIKI={W,alias};})();
