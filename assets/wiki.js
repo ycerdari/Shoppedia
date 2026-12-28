@@ -18,11 +18,15 @@ ebay:{info:[['Founded','1995, United States'],['Founder','Pierre Omidyar']],stor
 etsy:{info:[['Founded','2005, Brooklyn']],story:['Etsy grew around handmade goods, vintage finds and craft supplies.'],checks:[['Everything on Etsy is handmade by the seller.','False. It also allows vintage items and supplies.']],src:WP+'Etsy'}};
 const all=[...Object.entries(S).map(([k,s])=>({id:k,n:s.n,u:s.u,c:'Marketplace',o:'',d:s.d})),...window.STORES.map(([n,d,c,o])=>({id:n.toLowerCase().replace(/[^a-z0-9]+/g,'-'),n,u:'https://'+d,c,o}))];
 const app=document.querySelector('#app');
+// Store logos: the 16 platforms use images/, the others show their website's own icon, with initials as fallback.
+const host=u=>new URL(u).hostname;
+const icon=x=>S[x.id]?logo(x.id):`<img class="fav" src="https://www.google.com/s2/favicons?sz=128&domain=${host(x.u)}" data-n="${x.n}" alt="" width="64" height="64" style="background:#fff;padding:6px;object-fit:contain;align-self:flex-start">`;
+document.addEventListener('error',ev=>{const i=ev.target;if(!i.classList?.contains('fav'))return;const t=document.createElement('span');t.className='tag';t.textContent=i.dataset.n.slice(0,2).toUpperCase();i.replaceWith(t)},true);
 const list=(t,l)=>`<h2>${t}</h2><div class="box"><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
 const id=new URLSearchParams(location.search).get('s'),e=all.find(x=>x.id===id);
 if(e){
 const a=A[e.id];document.title=e.n+' · Shoppedia';
-app.innerHTML=`<p><a href="encyclopedia.html">← All entries</a></p>${S[e.id]?logo(e.id):''}<h1>${e.n}</h1><p>${e.d||`${e.n} is listed under ${e.c.toLowerCase()} (${e.o}).`}</p>
+app.innerHTML=`<p><a href="encyclopedia.html">← All entries</a></p>${icon(e)}<h1>${e.n}</h1><p>${e.d||`${e.n} is listed under ${e.c.toLowerCase()} (${e.o}).`}</p>
 <div class="box">${[['Category',e.c],...(a?.info||[])].map(([k,v])=>`<p><b>${k}:</b> ${v}</p>`).join('')}<a href="${e.u}" target="_blank" rel="noopener">Website</a></div>
 ${a?list('Back story',a.story)+list('Fact check',a.checks.map(([c,v])=>`<b>“${c}”</b> ${v}`))+`<p><a href="${a.src}" target="_blank" rel="noopener">Source and further reading</a></p>`:'<p class="box">Background and fact checks for this store are not written yet.</p>'}
 ${list('How to shop here',TIPS[e.c]||other)}
@@ -31,7 +35,7 @@ ${list('Know before you pay',['Check the web address carefully.','Never share an
 app.innerHTML=`<h1>Encyclopedia</h1><p>${all.length} stores and platforms. Delivery areas and most web addresses are not yet checked; confirm before you pay.</p><label>Search<input type="search" id="q"></label><label>Category<select id="c">${['All',...new Set(all.map(x=>x.c))].map(c=>`<option>${c}</option>`).join('')}</select></label><p id="n" aria-live="polite"></p><div class="grid" id="g"></div>`;
 const q=app.querySelector('#q'),c=app.querySelector('#c');
 const draw=()=>{const r=all.filter(x=>(c.value==='All'||x.c===c.value)&&x.n.toLowerCase().includes(q.value.toLowerCase())).sort((a,b)=>a.n.localeCompare(b.n));
-app.querySelector('#n').textContent=r.length+' entries';app.querySelector('#g').innerHTML=r.map(x=>`<a class="box" href="encyclopedia.html?s=${x.id}">${S[x.id]?logo(x.id):''}<h3>${x.n}</h3><p>${x.c}${A[x.id]?' · Full article':''}</p></a>`).join('')};
+app.querySelector('#n').textContent=r.length+' entries';app.querySelector('#g').innerHTML=r.map(x=>`<a class="box" href="encyclopedia.html?s=${x.id}">${icon(x)}<h3>${x.n}</h3><p>${x.c}${A[x.id]?' · Full article':''}</p></a>`).join('')};
 q.oninput=c.onchange=draw;draw();
 }
 })();
@@ -42,13 +46,17 @@ const W={}, id=new URLSearchParams(location.search).get('s'), h=document.querySe
 const alias={facebook:'facebookmarketplace',instagramshopping:'instagram',landers:'landerssuperstore',goldilocks:'goldilocksbakeshop',redribbon:'redribbonbakeshop',shakeys:'shakeyspizza',bh:'bhphotovideo',wilcon:'wilcondepot',samsungph:'samsung',xiaomiph:'xiaomi'};
 if(!id||!h||document.querySelector('#app').textContent.includes('Back story'))return;
 const k=id.replace(/[^a-z0-9]/g,''),t=W[alias[k]||k];if(!t)return;
-const url='https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t.replace(/ /g,'_'));
-fetch(url).then(r=>r.ok?r.json():null).then(j=>{if(!j||j.type!=='standard')return;
+const url='https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&origin=*&titles='+encodeURIComponent(t);
+fetch(url).then(r=>r.ok?r.json():null).then(j=>{const pg=j&&Object.values(j.query.pages)[0];if(!pg?.extract)return;
 const box=document.createElement('div');box.className='box';
 const add=(tag,text)=>{const x=document.createElement(tag);x.textContent=text;box.append(x);return x};
-add('h2','Background from Wikipedia');add('p',j.extract);
-const a=add('a','Read “'+j.title+'” on Wikipedia (text under CC BY-SA)');a.href='https://en.wikipedia.org/wiki/'+encodeURIComponent(j.title.replace(/ /g,'_'));a.target='_blank';a.rel='noopener';
-add('p','Summary of the company or service, not yet checked by Shoppedia. It may not be specific to the Philippines.');
+const cut=(text,max)=>text.length>max?text.slice(0,text.lastIndexOf('. ',max)+1):text;
+const [intro,...rest]=pg.extract.split(/\n+(?==)/);
+add('h2','Background from Wikipedia');add('p',cut(intro,1200));
+const hist=rest.find(x=>/^== *(History|Background) *==/.test(x));
+if(hist){const body=hist.replace(/^=+.*=+$/gm,'').trim();if(body){add('h2','History');add('p',cut(body,1800)).style.whiteSpace='pre-line'}}
+const a=add('a','Read “'+pg.title+'” on Wikipedia (text under CC BY-SA)');a.href='https://en.wikipedia.org/wiki/'+encodeURIComponent(pg.title.replace(/ /g,'_'));a.target='_blank';a.rel='noopener';
+add('p','Not yet checked by Shoppedia. It may not be specific to the Philippines.');
 h.parentNode.insertBefore(box,h.nextElementSibling.nextElementSibling);
 document.querySelectorAll('#app p.box').forEach(p=>{if(p.textContent.startsWith('Background and fact'))p.textContent='Shoppedia fact checks for this store are not written yet.'})}).catch(()=>{});
 })();
