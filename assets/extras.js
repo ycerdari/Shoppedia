@@ -42,7 +42,7 @@ if(page==='about'){
 const mail='cyrilwaltermomocustodio01@gmail.com';
 app.innerHTML=`<h1>About Shoppedia</h1>`+boxes([['Our mission','Help Filipino shoppers decide with clear information.'],['Unbiased','Listing a platform is not an endorsement.'],['Kept honest','Unchecked facts are marked as unchecked.'],['Created by','Cyril Walter M. Custodio, web and application developer.']])+
 `<form class="box" id="c"><h2>Get in touch</h2><label>Your name<input id="n" required></label><label>Message<textarea id="m" rows="4" required></textarea></label><button class="btn">Open in my email app</button><p>This opens a draft to ${mail}. You still need to press send.</p></form>
-<p><a href="https://www.facebook.com/cyril.walter.momoadelante.custodio/">Facebook</a> · <a href="https://www.youtube.com/@mowww-p1s">YouTube</a> · <a href="https://x.com/Bioberm0">X</a></p>`;
+<div class="social"><a href="https://www.facebook.com/cyril.walter.momoadelante.custodio/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><img src="assets/social/facebook.svg" alt=""></a><a href="https://www.youtube.com/@mowww-p1s" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><img src="assets/social/youtube.svg" alt=""></a><a href="https://x.com/Bioberm0" target="_blank" rel="noopener" aria-label="X" title="X"><img src="assets/social/x-twitter.svg" alt=""></a></div>`;
 document.querySelector('#c').onsubmit=e=>{e.preventDefault();location.href=`mailto:${mail}?subject=${encodeURIComponent('Shoppedia message from '+n.value)}&body=${encodeURIComponent(m.value)}`};
 }
 if(page==='safety'){

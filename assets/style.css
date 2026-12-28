@@ -23,3 +23,11 @@ section>h2{margin-bottom:20px}section.box>h2{margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:10px}.chip{font:700 15px 'Atkinson Hyperlegible',sans-serif;min-height:44px;display:inline-flex;align-items:center;padding:6px 14px;border:2px solid #14120F;border-radius:30px;background:#fff;color:#14120F;cursor:pointer;text-decoration:none}.chip[aria-pressed=true]{background:#FFD81F}
 .search input{min-height:58px;font-size:19px}.hero{padding:40px 24px}
 footer{background:#14120F;color:#F4F6F1;margin-top:40px}footer .wrap{display:grid;gap:28px;padding-top:40px}footer a{display:block;color:#FFD81F;padding:6px 0}
+/* Torn notebook scraps for home links */
+body[data-page=index] #app section p>a[href],body[data-page=index] #app section .box p>a[href]{display:inline-block;margin:14px 8px 4px 0;padding:18px 26px 20px 46px;color:#14120F;font:17px/28px 'Permanent Marker',cursive;text-decoration:none;transform:rotate(-1.5deg);transition:transform .15s;
+background:linear-gradient(90deg,transparent 30px,#E5484D 30px 32px,transparent 32px),repeating-linear-gradient(#FFFDF3 0 27px,#9DB9E8 27px 28px);
+clip-path:polygon(0 6%,7% 0,15% 7%,24% 1%,35% 6%,47% 0,58% 7%,69% 2%,80% 6%,91% 0,100% 5%,98% 30%,100% 55%,97% 78%,100% 94%,90% 100%,79% 93%,66% 99%,53% 94%,41% 100%,29% 93%,17% 99%,8% 94%,0 100%,2% 72%,0 48%,2% 25%)}
+body[data-page=index] #app section p>a[href]:hover{transform:rotate(1deg) translateY(-3px)}
+body[data-page=index] #app section>p{margin-top:20px}
+.social{display:flex;gap:18px;margin-top:8px}.social a{width:58px;height:58px;display:grid;place-items:center;background:#fff;border:3px solid #14120F;border-radius:50%;transition:transform .15s}.social a:hover{transform:translateY(-4px)}.social img{width:28px;height:28px}
+@media(prefers-reduced-motion:reduce){#app a{transition:none}}
