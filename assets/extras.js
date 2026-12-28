@@ -25,6 +25,7 @@ document.head.insertAdjacentHTML('beforeend','<link rel="icon" href="assets/logo
 const boxes=l=>`<div class="grid">${l.map(([t,d])=>`<div class="box"><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>`;
 document.querySelector('.links').insertAdjacentHTML('beforeend',`<a href="encyclopedia.html" ${page==='wiki'?'aria-current="page"':''}>Wiki</a>`);
 document.querySelector('.links').insertAdjacentHTML('beforeend',`<a href="play.html" ${page==='play'?'aria-current="page"':''}>Laro</a>`);
+document.querySelector('.links').insertAdjacentHTML('beforeend',`<a href="tools.html" ${page==='tools'?'aria-current="page"':''}>Tools</a>`);
 if(page==='safety'){const b=store('badges')||[];if(!b.includes('ingat'))store('badges',[...b,'ingat'])}
 if(views[page])views[page]();
 if(page==='index'){

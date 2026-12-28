@@ -1,0 +1,24 @@
+(()=>{
+const b=document.createElement('div');b.id='bot';
+b.innerHTML='<div class="box" id="bp" hidden role="dialog" aria-label="Tindera helper"><b>Tindera · automated helper</b><div id="bm" aria-live="polite"></div><form id="bf2"><input id="bi" aria-label="Your question" placeholder="Ask about stalls, returns, scams…" autocomplete="off"><button class="btn">Send</button></form></div><button class="btn" id="bt" aria-expanded="false">💬 Tindera</button>';
+document.body.append(b);
+const q=s=>b.querySelector(s),p=q('#bp'),m=q('#bm');
+const say=(text,links=[],me)=>{const d=document.createElement('div');d.className=me?'me':'she';d.textContent=text;links.forEach(([t,h])=>{const a=document.createElement('a');a.href=h;a.textContent=t+' →';d.append(a)});m.append(d);m.scrollTop=m.scrollHeight};
+const toggle=open=>{p.hidden=!open;q('#bt').setAttribute('aria-expanded',open);if(open){if(!m.children.length)say('Kumusta, suki! Ask me where to buy something, a store’s return rule, a shopping word or a scam question.');q('#bi').focus()}};
+q('#bt').onclick=()=>toggle(p.hidden);b.onkeydown=e=>{if(e.key==='Escape')toggle(false)};
+const NEED=[[/gamot|medicine|vitamin|drug/,['mercury-drug','watsons','rose-pharmacy']],[/grocer|food|pagkain|rice|ulam/,['grabmart','puregold','metromart']],[/makeup|skin|beauty|lipstick/,['watsons','sephora','beautymnl']],[/laptop|computer|gadget|phone|earphone/,['power-mac-center','datablitz','lazada']],[/appliance|ref|aircon|tv|furniture/,['abenson','ikea','wilcon']],[/book|school|notebook/,['national-book-store','fully-booked']],[/damit|clothes|shoes|bag|dress/,['zalora','bench','penshoppe']],[/preloved|second|used|ukay/,['carousell','facebook']]];
+const answer=t=>{const s=t.toLowerCase();
+const stall=Object.keys(S).find(k=>s.includes(S[k].n.toLowerCase()));
+if(/scam|budol|otp|phish|hack|fake/.test(s))return['Never share an OTP or password, and keep payment in official channels. If money was taken, call your bank or e-wallet now.',[['Budol Check and steps','safety.html']]];
+if(/return|refund|balik/.test(s))return stall?[S[stall].r||`I have not checked ${S[stall].n}’s return rule. Please read its policy.`,[[S[stall].n,'stall.html?s='+stall]]]:['Tell me the store name, for example “Shopee return”.'];
+const word=Object.keys(G).find(w=>new RegExp('\\b'+w+'\\b','i').test(s));if(word)return[`${word}: ${G[word]}`];
+if(stall)return[`${S[stall].n}: ${S[stall].d}`,[['Open stall page','stall.html?s='+stall]]];
+if(/gift|regalo/.test(s))return['Try the gift finder.',[['Gift finder','tools.html#gift']]];
+if(/sale|payday|discount/.test(s))return['See the coming sale and payday dates, and check the usual price first.',[['Sale calendar','stories.html']]];
+if(/budget|ipon|save/.test(s))return['Set a budget before you browse.',[['Budget planner','tools.html#budget']]];
+const n=NEED.find(([r])=>r.test(s));if(n)return['You can try these stalls. Check delivery to your address.',n[1].filter(k=>S[k]).map(k=>[S[k].n,'stall.html?s='+k])];
+if(/^(hi|hello|kumusta|hey)\b/.test(s))return['Hello! What are you shopping for?'];
+if(/salamat|thank/.test(s))return['Walang anuman. Happy shopping!'];
+return['I only know the basics. Try a store name, an item, “return”, “scam” or “sale”.',[['Search all stalls','stall.html']]]};
+q('#bf2').onsubmit=e=>{e.preventDefault();const t=q('#bi').value.trim();if(!t)return;say(t,[],true);say(...answer(t));q('#bi').value=''};
+})();
